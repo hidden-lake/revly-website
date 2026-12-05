@@ -7,7 +7,7 @@ export const meta = {
   "slug": "respond-to-negative-g2-review",
   "title": "How to respond to a negative G2 review",
   "metaTitle": "How to Respond to a Negative G2 Review: 4 Examples | Revly",
-  "metaDescription": "Own the problem in a public reply and say what happens next. G2 won't remove a review for being negative. When to report it instead, and four example replies.",
+  "metaDescription": "Respond to a negative G2 review by owning the problem in public. When to report it instead, four example replies, and how AI can draft them in your voice.",
   "excerpt": "Own the problem in public and say what happens next. When to report a review instead, four example replies you can adapt, and how AI can draft replies in your company's voice on every platform.",
   "description": "How to respond to a negative G2 review: how AI can draft replies in your company's voice, when to reply and when to use Report a Concern, the four parts of a good reply, and four example replies for common situations.",
   "author": "Revly team",
