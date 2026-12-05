@@ -17,9 +17,9 @@ export const meta = {
     "g2-badges-explained"
   ],
   "category": "Responding",
-  "datePublished": "2026-11-30",
-  "dateModified": "2026-11-30",
-  "dateDisplay": "30 November 2026",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "dateDisplay": "5 December 2026",
   "readTime": "9 min read",
   "cover": "/assets/blog/cover-respond-to-negative-g2-review.svg",
   "coverAlt": "Hand-drawn illustration of a speech bubble replying to a two-star rating.",
