@@ -17,17 +17,17 @@ export const meta = {
     'Only two G2 badges have a published number: Users Love Us at 20 reviews and 4.0 stars, and AI Users Trust at 25 responses. Everything else is a ranking, and since Summer 2025 displaying most badges needs a paid plan.',
   author: 'Revly team',
   // Closest topics: the review counts behind the badges, then the wider platform set.
-  related: ['how-many-g2-reviews-do-you-need', 'g2-alternatives'],
+  related: ['how-many-g2-reviews-do-you-need', 'g2-alternatives', 'g2-capterra-acquisition-review-management'],
   category: 'Review platforms',
   datePublished: '2026-09-04',
-  dateModified: '2026-09-04',
-  dateDisplay: '4 September 2026',
-  readTime: '8 min read',
+  dateModified: '2026-12-05',
+  dateDisplay: '5 December 2026',
+  readTime: '9 min read',
   cover: '/assets/blog/cover-g2-badges.svg',
   coverAlt: 'Hand-drawn illustration of an award rosette with a price tag hanging from it.',
   featured: false,
   keywords:
-    'G2 badge, G2 badges, Users Love Us badge, G2 Leader badge, AI Users Trust badge, G2 badge requirements, G2 pricing',
+    'G2 badge, G2 badges, Users Love Us badge, G2 Leader badge, AI Users Trust badge, G2 badge requirements, G2 pricing, Capterra badges, Software Advice FrontRunners, GetApp Category Leaders, G2 Best Software Awards',
   about: [{ '@type': 'Organization', name: 'G2', url: 'https://www.g2.com/' }],
   citation: [
     { '@type': 'CreativeWork', name: 'G2 Badges documentation', url: 'https://documentation.g2.com/docs/g2-badges' },
@@ -36,6 +36,8 @@ export const meta = {
     { '@type': 'CreativeWork', name: 'G2 Research Agenda', url: 'https://research.g2.com/methodology/research-agenda' },
     { '@type': 'CreativeWork', name: 'G2 Marketing Solutions pricing', url: 'https://www.g2.com/products/g2/pricing' },
     { '@type': 'CreativeWork', name: 'G2 Trust Badges', url: 'https://sell.g2.com/g2-trust-badges' },
+    { '@type': 'CreativeWork', name: 'Capterra Shortlist methodology', url: 'https://www.capterra.com/resources/proprietary-data-research/#capterra-shortlist-methodology' },
+    { '@type': 'CreativeWork', name: 'Software Advice FrontRunners methodology', url: 'https://www.softwareadvice.com/legal-page/frontrunners-methodology/' },
   ],
   cta: {
     headingTop: 'Every review you collect,',
@@ -65,7 +67,7 @@ export const blocks = [
     type: 'graphic',
     name: 'badge-matrix',
     caption:
-      "From [G2's badge documentation](https://documentation.g2.com/docs/g2-badges), updated 5 March 2026, and [G2's research scoring methodologies](https://documentation.g2.com/docs/research-scoring-methodologies).",
+      "From [G2's badge documentation](https://documentation.g2.com/docs/g2-badges) and [G2's research scoring methodologies](https://documentation.g2.com/docs/research-scoring-methodologies).",
   },
   {
     type: 'p',
@@ -79,7 +81,7 @@ export const blocks = [
   { type: 'h2', text: 'Since Summer 2025, displaying a badge requires a paid plan' },
   {
     type: 'p',
-    text: 'This change lives in a G2 announcement from April 2025 and never made it into the badge documentation, which is why so few people know about it.',
+    text: 'G2 announced the change in April 2025, and its [badge documentation](https://documentation.g2.com/docs/g2-badges) now says it plainly: free profiles "can only access and share the Users Love Us badge."',
   },
   {
     type: 'quote',
@@ -130,7 +132,7 @@ export const blocks = [
   { type: 'h2', text: 'The AI Users Trust badges, which nobody has noticed yet' },
   {
     type: 'p',
-    text: 'G2 added a badge family for AI trust, and it is currently the most gettable badge in the system, partly because so few vendors have registered that it exists.',
+    text: 'G2 added a badge family for AI trust, still labelled a beta on its [trust badges page](https://sell.g2.com/g2-trust-badges), and it is currently the most gettable badge in the system, partly because so few vendors have registered that it exists.',
   },
   {
     type: 'p',
@@ -146,6 +148,21 @@ export const blocks = [
     text: 'For any product with AI functionality, this is cheaper to chase than a Leader placement. The pool competing for it is small, and 25 answers to a defined question set is a target you can actually work toward. The AI Verified tag is the prerequisite, and it is the step most teams have skipped.',
   },
 
+  { type: 'h2', text: 'Capterra, Software Advice and GetApp badges, now inside G2' },
+  {
+    type: 'p',
+    text: "Since G2 bought Capterra, the badge page has grown. G2's [badge documentation](https://documentation.g2.com/docs/g2-badges) now has a tab for each of Capterra, Software Advice and GetApp, with its own badge types and the same download and share options as the G2 badges.",
+  },
+  {
+    type: 'graphic',
+    name: 'marketplace-badges',
+    caption: "Badge types listed in [G2's badge documentation](https://documentation.g2.com/docs/g2-badges).",
+  },
+  {
+    type: 'p',
+    text: "Each marketplace awards these on its own terms, not G2's. G2 points to [Capterra's Shortlist methodology](https://www.capterra.com/resources/proprietary-data-research/#capterra-shortlist-methodology) and [Software Advice's FrontRunners methodology](https://www.softwareadvice.com/legal-page/frontrunners-methodology/), and links none for GetApp. The documentation also doesn't say whether these badges need a paid G2 profile, so check in my.G2 before you plan a page around one.",
+  },
+
   { type: 'h2', text: 'When badges are awarded, and the date that actually matters' },
   {
     type: 'p',
@@ -158,11 +175,11 @@ export const blocks = [
   },
   {
     type: 'p',
-    text: 'Best Software Awards run on a separate annual cycle, counting reviews from 1 January to 31 December of the preceding year, with the 2026 awards launching on 18 February 2026.',
+    text: "Best Software Awards run on a separate annual cycle, counting reviews from 1 January to 31 December of the preceding year. For the 2027 awards, [G2's research agenda](https://research.g2.com/methodology/research-agenda) sets the review deadline at 31 December 2026 and the launch on 23 February 2027.",
   },
   {
     type: 'p',
-    text: 'One inconsistency we could not resolve, and we would rather flag it than pick a side. G2\'s scoring documentation says Best Software Awards need "at least 10 reviews in the past year." G2\'s [trust badges page](https://sell.g2.com/g2-trust-badges) says that to be eligible for the Software Sellers or Software Products Best Of lists "you must receive at least 50 approved and published reviews during any given evaluation period." Two G2 pages, two numbers. They may describe different award lists. If Best Software is a goal for you, ask your G2 rep in writing which one applies.',
+    text: "To be scored at all, a product needs at least 10 reviews in a category within that calendar year, according to [G2's scoring methodology](https://documentation.g2.com/docs/research-scoring-methodologies). Reviews submitted by 31 December 2026 are the last that count toward the 2027 awards.",
   },
   {
     type: 'p',
@@ -221,7 +238,7 @@ export const faqs = [
   },
   {
     q: 'Can you display a G2 Leader badge on a free profile?',
-    a: 'The badge image, no. G2 does permit free profiles to reference the placement in text with a backlink, and gives "We are recognized as a Leader in a G2 Winter 2025 Report" as the example wording.',
+    a: 'The badge image, no. G2 does permit free profiles to reference the placement in text with a backlink, and gives "We are recognized as a Leader in a G2 Winter 2025 Report" as the example wording. Downloading the graphic for any badge earned since the Summer 2025 report needs a paid profile.',
   },
   {
     q: 'How much does a G2 badge cost?',
@@ -232,12 +249,16 @@ export const faqs = [
     a: "Your product needs the AI Verified tag and at least 25 responses to G2's AI trust questions. Badges are then awarded by percentile, Gold at the 90th percentile or above, Silver from the 80th, Bronze from the 70th, and renewed quarterly.",
   },
   {
+    q: 'Can you get Capterra badges through G2?',
+    a: "Yes. G2's badge page now has a tab each for Capterra, Software Advice and GetApp. Capterra offers Ease of use, Rating, Shortlist and Value badges. Software Advice offers Frontrunners, Most recommended and Rating. GetApp offers Category leaders, Features and functionality, and Rating. Each marketplace awards them by its own methodology.",
+  },
+  {
     q: 'How often are G2 badges awarded?',
-    a: 'Grid and Index Report badges are awarded quarterly, in Winter, Spring, Summer and Fall seasons. AI Users Trust badges renew quarterly on the same schedule. Best Software Awards are annual and published each February.',
+    a: 'Grid and Index Report badges are awarded quarterly, in Winter, Spring, Summer and Fall seasons. AI Users Trust badges renew quarterly on the same schedule. Best Software Awards are annual and published each February. Each season has its own review deadline, listed in G2\'s research agenda.',
   },
   {
     q: 'Do G2 badges expire?',
-    a: 'Badges are tied to a reporting season and get replaced automatically with one from the most recent season. A free profile keeps access to badges it earned before the Summer 2025 change.',
+    a: 'Badges are tied to a reporting season and get replaced automatically with one from the most recent season. A free profile keeps access to badges it earned before the Summer 2025 change. Badges earned since then need a paid profile to download.',
   },
   {
     q: "Should you add G2's star ratings to your search results?",
