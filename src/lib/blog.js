@@ -25,8 +25,14 @@ export const POSTS = [
   { ...respondingToSoftwareReviewsMeta, blocks: respondingToSoftwareReviewsBlocks, faqs: respondingToSoftwareReviewsFaqs },
 ];
 
-// Newest first on the index. Sorting on the ISO date rather than the display string.
-export const POSTS_BY_DATE = [...POSTS].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
+// Newest first on the index, so the latest post always takes the featured slot next to
+// the blog hero. Sorting on the ISO date rather than the display string. Posts published on
+// the same day fall back to the order they were added to POSTS, latest first (new posts are
+// appended to the end of the list).
+export const POSTS_BY_DATE = POSTS
+  .map((post, i) => ({ post, i }))
+  .sort((a, b) => b.post.datePublished.localeCompare(a.post.datePublished) || b.i - a.i)
+  .map(({ post }) => post);
 
 export function getPost(slug) {
   return POSTS.find((p) => p.slug === slug);
