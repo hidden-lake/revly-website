@@ -12,6 +12,7 @@
 import React from 'react';
 import { Inline } from './blog-inline.jsx';
 import { CLAUDE_STEPS, CHATGPT_STEPS } from '../content/post-connect-review-data-ai.js';
+import { NEGATIVE_REVIEW_PATHS, REPLY_ANATOMY, AI_REPLY_CHAT, AI_REPLY_REVLY, REPORT_STEPS, AFTER_REPLY, QUICK_ANSWERS, REVIEW_REPLACED } from '../content/post-respond-to-negative-g2-review.js';
 
 // ---------------------------------------------------------------- shared bits
 function Fig({ children, wide = true, className = '' }) {
@@ -1010,6 +1011,112 @@ function ChatgptConnectorSteps() {
   return <NumberedSteps steps={CHATGPT_STEPS} />;
 }
 
+
+// =============================================================================
+// Post 6: How to respond to a negative G2 review
+// =============================================================================
+
+// Drafting replies with a chatbot versus in Revly. The left column is dimmed: same
+// job, more manual steps, repeated for every review.
+function AiReplyWorkflows() {
+  return (
+    <Fig>
+      <div className="fig-split">
+        <div className="fig-col">
+          <h4>Pasting into a chatbot</h4>
+          <div className="fig-sub">For every review, on every platform</div>
+          <ul className="fig-list dim">
+            {AI_REPLY_CHAT.map((t) => <li key={t}><span>{t}</span></li>)}
+          </ul>
+        </div>
+        <div className="fig-col">
+          <h4>In Revly</h4>
+          <div className="fig-sub">Your tone is set once</div>
+          <ul className="fig-list">
+            {AI_REPLY_REVLY.map((t) => <li key={t}><span>{t}</span></li>)}
+          </ul>
+        </div>
+      </div>
+    </Fig>
+  );
+}
+
+function ReportSteps() {
+  return <NumberedSteps steps={REPORT_STEPS} />;
+}
+
+// Reply or report: each kind of negative review on the left, the action it gets on
+// the right. The arrow is decorative; the row reads in order without it.
+function NegativeReviewPaths() {
+  return (
+    <Fig>
+      <ol className="fig-paths">
+        {NEGATIVE_REVIEW_PATHS.map((p) => (
+          <li key={p.review}>
+            <div className="fig-path-review">{p.review}</div>
+            <span className="fig-path-arrow" aria-hidden="true">&rarr;</span>
+            <div className="fig-path-action">
+              <span className={`fig-path-pill ${p.kind}`}>{p.action}</span>
+              <div className="fig-path-detail">{p.detail}</div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </Fig>
+  );
+}
+
+// Four connected step cards, used for the parts of a reply and for what follows it.
+function StepCards({ steps }) {
+  return (
+    <Fig>
+      <div className="fig-flow">
+        <ol className={`fig-setup ${steps.length === 4 ? 'fig-setup-4' : ''}`}>
+          {steps.map((s, i) => (
+            <li key={s.step}>
+              <span className="n" aria-hidden="true">{i + 1}</span>
+              <div className="t">{s.step}</div>
+              <div className="s">{s.line}</div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </Fig>
+  );
+}
+
+function ReplyAnatomy() {
+  return <StepCards steps={REPLY_ANATOMY} />;
+}
+
+function ReviewReplaced() {
+  return <StepCards steps={REVIEW_REPLACED} />;
+}
+
+// Four yes/no answers, the question small on top and the answer large.
+function QuickAnswers() {
+  return (
+    <Fig>
+      <div className="fig-flow">
+        <div className="fig-tiles fig-qa">
+          {QUICK_ANSWERS.map((x) => (
+            <div key={x.q} className={`fig-tile ${x.a === 'Yes' ? 'fig-conn-on' : ''}`}>
+              <div className="q">{x.q}</div>
+              <div className="n">{x.a}</div>
+              <div className="s">{x.s}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Fig>
+  );
+}
+
+function AfterReply() {
+  return <StepCards steps={AFTER_REPLY} />;
+}
+
+
 const GRAPHICS = {
   'mcp-plans': McpPlans,
   'platform-connectors': PlatformConnectors,
@@ -1040,6 +1147,13 @@ const GRAPHICS = {
   'ai-trust-tiers': AiTrustTiers,
   'release-dates': ReleaseDates,
   'chase-order': ChaseOrder,
+  'ai-reply-workflows': AiReplyWorkflows,
+  'report-steps': ReportSteps,
+  'after-reply': AfterReply,
+  'review-replaced': ReviewReplaced,
+  'quick-answers': QuickAnswers,
+  'negative-review-paths': NegativeReviewPaths,
+  'reply-anatomy': ReplyAnatomy,
 };
 
 // An unknown name renders nothing rather than crashing the build, but it is a
