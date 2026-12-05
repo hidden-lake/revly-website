@@ -405,9 +405,7 @@
 .fig-setup .t { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: .98rem; margin-bottom: .3rem; }
 .fig-setup .s { font-size: .82rem; color: hsl(var(--foreground)/0.55); line-height: 1.45; }
 
-/* Respond to a negative G2 review: source links, reply-or-report rows, 4-step setup */
-.fig-src { margin-left: .2rem; font-size: .78rem; font-weight: 600; color: hsl(var(--foreground)/0.5); text-decoration: underline; }
-.fig-src:hover { color: hsl(var(--primary)); }
+/* Respond to a negative G2 review: reply-or-report rows, 4-step cards */
 .fig-paths { list-style: none; margin: 0; padding: 0; }
 .fig-paths li { display: grid; grid-template-columns: 1fr; gap: .5rem; padding: 1.1rem 1.5rem; border-bottom: 1px solid hsl(var(--border)); }
 .fig-paths li:last-child { border-bottom: 0; }

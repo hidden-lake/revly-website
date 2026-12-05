@@ -9,7 +9,7 @@ export const meta = {
   "metaTitle": "How to Respond to a Negative G2 Review: 4 Examples | Revly",
   "metaDescription": "Own the problem in a public reply and say what happens next. G2 won't remove a review for being negative. When to report it instead, and four example replies.",
   "excerpt": "The reply goes up in public, and it should own the problem and say what happens next. G2 will not remove a review for being negative, and it forbids contacting the reviewer to get it changed. Below: when to report a review instead of replying, and four example replies.",
-  "description": "How to respond to a negative G2 review: what G2's guidelines require and forbid, when to reply and when to use Report a Concern, the four parts of a good reply, and four example replies for common situations.",
+  "description": "How to respond to a negative G2 review: how AI can draft replies in your company's voice, when to reply and when to use Report a Concern, the four parts of a good reply, and four example replies for common situations.",
   "author": "Revly team",
   "related": [
     "how-many-g2-reviews-do-you-need",
@@ -24,7 +24,7 @@ export const meta = {
   "cover": "/assets/blog/cover-respond-to-negative-g2-review.svg",
   "coverAlt": "Hand-drawn illustration of a speech bubble replying to a two-star rating.",
   "featured": false,
-  "keywords": "how to respond to a negative G2 review, respond to bad G2 review, G2 vendor response, can you reply to G2 reviews, G2 report a concern, can you get a G2 review removed, respond to negative reviews B2B",
+  "keywords": "how to respond to a negative G2 review, how to respond to negative reviews, AI review response, AI replies to G2 reviews, respond to bad G2 review, G2 vendor response, can you reply to G2 reviews, G2 report a concern, can you get a G2 review removed, respond to negative reviews B2B",
   "about": [
     {
       "@type": "Organization",
@@ -82,52 +82,35 @@ export const meta = {
 export const blocks = [
   {
     "type": "lead",
-    "text": "A two-star review has just appeared on your G2 profile, and someone on your team is already asking whether to answer it and what G2 will let you do about it. The reply goes up in public, and it should own the problem and say what happens next. G2 will not remove a review for being negative, and it forbids contacting the reviewer to get it changed."
+    "text": "A two-star review has just appeared on your G2 profile, and someone on your team is already asking whether to answer it and what G2 will let you do about it. If your G2 profile is on a paid plan, you can reply in public under the review, and the reply should own the problem and say what happens next. G2 will not remove a review for being negative, and it forbids contacting the reviewer to get it changed."
   },
   {
     "type": "p",
-    "text": "You are writing that reply for the next buyer who reads the review as much as for the person who wrote it. Revly's Respond feature drafts it in your brand voice from tone instructions you set. It also keeps every unanswered review across G2, Capterra and the app marketplaces in one list, and one click opens the review on G2 so someone on your team can post the reply."
+    "text": "You are writing that reply for the next buyer who reads the review as much as for the person who wrote it. AI can take the first draft off your hands, as long as it writes in your company's voice and a person checks the facts before it goes up."
   },
   {
     "type": "h2",
-    "text": "How does Revly help you draft the reply?"
+    "text": "How can AI help you respond to negative reviews?"
   },
   {
     "type": "p",
-    "text": "Most of the difficulty in answering a negative review is getting the tone right while you are slightly annoyed. In [Revly's response workspace](/manage-review-responses/) you set tone instructions once: formal or casual, the sign-off you use, the words you like and the ones you avoid. When a negative review comes in, the AI draft starts from those instructions and the review text, so the first version already sounds like your company, whoever happened to open the dashboard that afternoon."
+    "text": "The hardest part of answering a negative review is getting the tone right while you are slightly annoyed, and that is the part AI does well. Paste the review into Claude, ChatGPT or whichever AI tool you use, tell it how your company usually sounds and what happened on your side, and ask for a reply. You get a calm first draft in seconds. Check every fact in it before it goes anywhere, because the AI only knows what you told it."
   },
   {
     "type": "p",
-    "text": "A person still reads the draft, edits it and posts it. One click opens the review on G2, the reply goes in there, and Revly keeps an edit history of who drafted and who posted each response. When someone asks three months later who promised a fix on that review, the history answers it."
+    "text": "That works, but it gets slow. Every review means finding it, copying it into the chat, explaining your tone again and copying the draft back. The chat has no idea which reviews are still waiting for an answer, and two people on your team will describe your tone two different ways."
   },
   {
     "type": "p",
-    "text": "The other half of the job is knowing which reviews still need an answer. [Revly brings reviews from every connected platform into one dashboard](/monitor-platforms/) and checks them the same day, with filters for rating and response status. Unresponded reviews at three stars or fewer make a sensible standing list for whoever owns replies."
-  },
-  {
-    "type": "h2",
-    "text": "What G2 requires, and what it only suggests"
-  },
-  {
-    "type": "p",
-    "text": "Responding on G2 is a paid-profile feature. G2's [review activity documentation](https://documentation.g2.com/docs/review-activity) says responding to reviews isn't available for free profiles. On a paid profile, your response is published below the review, labelled with your name and organisation, and you can edit or delete it later by opening the review again."
-  },
-  {
-    "type": "p",
-    "text": "G2's [community guidelines](https://legal.g2.com/community-guidelines) treat the reply as the seller's chance to give its perspective on inaccurate or negative commentary, in public, on the profile. The same page sets the limits. G2 does not edit or remove reviews at a seller's request, and it does not act as a fact-finder in disputes between sellers and reviewers. Vendors must not try to identify or contact a reviewer \"for the purpose of influencing, coercing, or pressuring the reviewer\" to change their review, and they must not discourage negative reviews. G2's [moderation documentation](https://documentation.g2.com/help/docs/reporting-a-review-for-moderation) adds that a review's positive or negative tone is no basis for removal."
-  },
-  {
-    "type": "p",
-    "text": "Most advice online blends those rules with G2's suggestions about tone, which are sensible, but they are suggestions and not rules. Keeping the two apart settles arguments quickly when a colleague insists that G2 will take the review down if you explain the situation, or that an unanswered review breaks some rule."
+    "text": "G2 has started to close part of that gap. When you answer from Respond to Reviews in my.G2, G2 shows [suggested AI replies](https://documentation.g2.com/docs/review-activity) next to the review, with an option to generate a longer one. Like any reply on G2, it needs a paid profile: G2's documentation says responding to reviews isn't available for free profiles. And G2's suggestions only cover G2, while most software companies also collect reviews on Capterra, Trustpilot, an app marketplace or [one of the other review sites B2B buyers read](/blog/g2-alternatives/)."
   },
   {
     "type": "graphic",
-    "name": "g2-rules-vs-advice",
-    "caption": "Rules from G2's [community guidelines](https://legal.g2.com/community-guidelines), [review activity documentation](https://documentation.g2.com/docs/review-activity) and [moderation documentation](https://documentation.g2.com/help/docs/reporting-a-review-for-moderation). Advice from G2's [how to respond to reviews guide](https://learn.g2.com/hubfs/Sell%20Microsite%20Files/How%20to%20Respond%20to%20Reviews%20One-Pager.pdf) and [learn hub](https://learn.g2.com/actioning-customer-reviews)."
+    "name": "ai-reply-workflows"
   },
   {
     "type": "p",
-    "text": "We would depart from one piece of that advice. G2's [one-page response guide](https://learn.g2.com/hubfs/Sell%20Microsite%20Files/How%20to%20Respond%20to%20Reviews%20One-Pager.pdf) says not to reply to reviews with vague, unactionable or rude language. For rude reviews we agree. For vague ones, a two-sentence reply that offers help costs very little, and a buyer scanning your profile has no way to tell a vague review you chose to leave from one nobody noticed."
+    "text": "That is the job Revly is built for. [Revly brings reviews from G2, Capterra, Trustpilot and the app marketplaces into one dashboard](/monitor-platforms/), checked the same day, so you can filter to every review that still needs a reply. On paid plans, one click drafts a response in your company's voice, from tone instructions you set once in [Revly's response workspace](/manage-review-responses/): formal or casual, your sign-off, the words you use and the ones you avoid. A person still edits the draft and posts it. One click opens the review on its platform, and Revly keeps an edit history of who drafted and who posted each reply."
   },
   {
     "type": "h2",
@@ -143,11 +126,15 @@ export const blocks = [
   },
   {
     "type": "p",
-    "text": "The most common case is a fair complaint about something specific. That review gets a reply that owns the problem, and the same review gets forwarded to the team that can fix it. When the complaint is about something you have since changed, resist the urge to ask the reviewer to revise their rating in the reply, because a public nudge to change a review sits close to the pressure G2's guidelines forbid, and the buyer reading it learns what they need from the fix itself."
+    "text": "The most common case is a fair complaint about something specific. That review gets a reply that owns the problem, and the same review gets forwarded to the team that can fix it. When the complaint is about something you have since changed, resist the urge to ask the reviewer to revise their rating in the reply. A public nudge to change a review sits close to the pressure [G2's community guidelines](https://legal.g2.com/community-guidelines) forbid, and the buyer reading it learns what they need from the fix itself."
   },
   {
     "type": "p",
     "text": "A claim that is wrong, such as a feature they say is missing when it exists, gets one plain correction. Write it for the person reading later, who wants the fact, and leave out any suggestion the reviewer should have looked harder."
+  },
+  {
+    "type": "p",
+    "text": "We would depart from G2's own advice on one point. Its [one-page response guide](https://learn.g2.com/hubfs/Sell%20Microsite%20Files/How%20to%20Respond%20to%20Reviews%20One-Pager.pdf) says not to reply to vague, unactionable or rude reviews. For rude reviews we agree. For vague ones, a two-sentence reply that offers help costs very little, and a buyer scanning your profile can't tell a vague review you chose to leave from one nobody noticed."
   },
   {
     "type": "h2",
@@ -155,15 +142,20 @@ export const blocks = [
   },
   {
     "type": "p",
-    "text": "Reporting is for reviews that break G2's rules, and a low star rating never does. G2's guidelines encourage reports on reviews that \"seem fake, out of place, or to come from a biased source\", which covers a review of a different product, one from a competitor, or one that cannot be from a real user."
+    "text": "Reporting is for reviews that break G2's rules, and a low star rating never does. G2's [moderation documentation](https://documentation.g2.com/help/docs/reporting-a-review-for-moderation) says a review's positive or negative tone is no basis for removal, and its [community guidelines](https://legal.g2.com/community-guidelines) say G2 doesn't edit or remove reviews at a seller's request. What the guidelines do encourage is reporting reviews that \"seem fake, out of place, or to come from a biased source\", which covers a review of a different product, one from a competitor, or one that cannot be from a real user."
   },
   {
     "type": "p",
-    "text": "You report from the review itself. The [review activity documentation](https://documentation.g2.com/docs/review-activity) describes opening the review, choosing Report a concern from the menu, then adding a title, a reason and a comment. G2 says its moderation team reviews the concern within 2 business days. Give the moderators something to work with. G2's guidelines note that vagueness alone is not a clear sign a review is inauthentic, and that a dispute over a vague review is more likely to succeed when it comes with a second reason."
+    "text": "You report from the review itself."
+  },
+  {
+    "type": "graphic",
+    "name": "report-steps",
+    "caption": "Steps from G2's [review activity documentation](https://documentation.g2.com/docs/review-activity) and [community guidelines](https://legal.g2.com/community-guidelines)."
   },
   {
     "type": "p",
-    "text": "Reporting and replying can run side by side. We would still reply while a report is open: keep it short and neutral, and never speculate about who wrote the review."
+    "text": "Give the moderators something to work with. G2's guidelines note that vagueness alone is not a clear sign a review is inauthentic, and that a dispute over a vague review is more likely to succeed when it comes with a second reason. Reporting and replying can run side by side. We would still reply while a report is open: keep it short and neutral, and never speculate about who wrote the review."
   },
   {
     "type": "h2",
@@ -255,11 +247,15 @@ export const blocks = [
   },
   {
     "type": "h2",
-    "text": "What happens after the reply is posted"
+    "text": "What to do after the reply is posted"
   },
   {
     "type": "p",
-    "text": "A negative review is also a support ticket and a product signal. G2's own [guide to actioning reviews](https://learn.g2.com/actioning-customer-reviews) says customer success teams should treat negative and constructive reviews as signals to follow up. In practice that means forwarding the review to whoever owns the problem, with the reviewer's words intact, and fixing it through your normal support channels if the customer is already talking to you. It never means chasing the reviewer about the review."
+    "text": "The reply is public, but the feedback behind it is still yours to act on. G2's own [guide to actioning reviews](https://learn.g2.com/actioning-customer-reviews) suggests customer success teams treat negative and constructive reviews as signals to follow up. If the customer is already talking to your support team, help them with the problem there. Share the reviewer's words with whoever owns that part of the product, and if several reviews point at the same gap, that is a strong case for the roadmap. The one thing never to do is contact the reviewer about the review itself: G2's [community guidelines](https://legal.g2.com/community-guidelines) forbid trying to identify or contact a reviewer to influence, coerce or pressure them into changing it."
+  },
+  {
+    "type": "graphic",
+    "name": "after-reply"
   },
   {
     "type": "p",
@@ -271,11 +267,11 @@ export const blocks = [
   },
   {
     "type": "p",
-    "text": "A single negative review also carries less weight over time than it feels like on the day. [G2 weights reviews on a decay curve](https://documentation.g2.com/docs/research-scoring-methodologies), so an older review drops to roughly 3% of its original weight after about three years, which is also why [a G2 review count needs steady topping up](/blog/how-many-g2-reviews-do-you-need/)."
+    "text": "A single negative review also carries less weight over time than it feels like on the day. [G2 weights reviews on a decay curve](https://documentation.g2.com/docs/research-scoring-methodologies), so an older review drops to roughly 3% of its original weight after about three years. The same weighting applies to the satisfaction and market presence scores G2 plots on its Grid reports, where most of [the badges you can earn](/blog/g2-badges-explained/) come from. It is also why [a G2 review count needs steady topping up](/blog/how-many-g2-reviews-do-you-need/)."
   },
   {
     "type": "p",
-    "text": "If the same complaint shows up on Capterra, the same rules apply to newer reviews there. G2's [community guidelines](https://legal.g2.com/community-guidelines) cover G2, Capterra, Software Advice and GetApp for reviews submitted through G2's unified review flow, while reviews submitted earlier stay under the guidelines in effect when they were written."
+    "text": "If the same complaint shows up on Capterra, the same rules apply to newer reviews there, because [G2 now owns Capterra](/blog/g2-capterra-acquisition-review-management/). G2's [community guidelines](https://legal.g2.com/community-guidelines) cover G2, Capterra, Software Advice and GetApp for reviews submitted through G2's unified review flow, while reviews submitted earlier stay under the guidelines in effect when they were written."
   }
 ];
 
@@ -283,6 +279,10 @@ export const faqs = [
   {
     "q": "Can you respond to a negative review on G2?",
     "a": "Yes, if your G2 profile is on a paid plan. G2's documentation says responding to reviews isn't available for free profiles. A seller's response is published below the review, labelled with the responder's name and organisation, and it can be edited or deleted later from Review Activity in my.G2."
+  },
+  {
+    "q": "Can AI write replies to G2 reviews?",
+    "a": "Yes. G2 shows suggested AI replies when you respond from my.G2 on a paid profile, and any AI tool such as Claude or ChatGPT can draft one if you paste in the review. Revly drafts replies across G2, Capterra, Trustpilot and the app marketplaces in your company's voice. A person should check and post every reply."
   },
   {
     "q": "Will G2 remove a negative review if you ask?",
@@ -360,52 +360,42 @@ export const NEGATIVE_REVIEW_PATHS = [
   }
 ];
 
-export const G2_RULES = [
-  {
-    "text": "Sellers may respond publicly to reviews on their profile.",
-    "href": "https://legal.g2.com/community-guidelines"
-  },
-  {
-    "text": "Responding to reviews isn't available on free profiles.",
-    "href": "https://documentation.g2.com/docs/review-activity"
-  },
-  {
-    "text": "Replies appear under the review with your name and organisation, and you can edit or delete them.",
-    "href": "https://documentation.g2.com/docs/review-activity"
-  },
-  {
-    "text": "G2 does not edit or remove reviews at a seller's request.",
-    "href": "https://legal.g2.com/community-guidelines"
-  },
-  {
-    "text": "Positive or negative tone is not a basis for removal.",
-    "href": "https://documentation.g2.com/help/docs/reporting-a-review-for-moderation"
-  },
-  {
-    "text": "Vendors must not try to identify or contact a reviewer to influence, coerce or pressure them into changing a review, or discourage negative reviews.",
-    "href": "https://legal.g2.com/community-guidelines"
-  }
+export const AI_REPLY_CHAT = [
+  "Find the review on G2, Capterra or wherever it landed",
+  "Copy it into Claude or ChatGPT",
+  "Explain your company's tone again",
+  "Copy the draft back and post it",
+  "Repeat for the next review"
 ];
 
-export const G2_ADVICE = [
+export const AI_REPLY_REVLY = [
+  "See every review still waiting for a reply, across platforms",
+  "Draft a reply in your company's voice in one click",
+  "Edit it, open the review on its platform and post"
+];
+
+export const REPORT_STEPS = [
+  "Open the review in my.G2 and choose Report a concern from its menu.",
+  "Add a title, a reason and a comment.",
+  "Give evidence, such as why it can't come from a real user. G2 says vagueness alone isn't enough.",
+  "G2's moderation team reviews the concern within 2 business days."
+];
+
+export const AFTER_REPLY = [
   {
-    "text": "Respond to positive and negative reviews alike.",
-    "href": "https://documentation.g2.com/docs/review-activity"
+    "step": "Reply in public",
+    "line": "Own the problem and say what happens next."
   },
   {
-    "text": "If the complaint is justified, lead with an apology and explain the steps you are taking.",
-    "href": "https://learn.g2.com/hubfs/Sell%20Microsite%20Files/How%20to%20Respond%20to%20Reviews%20One-Pager.pdf"
+    "step": "Follow up in support",
+    "line": "If the customer is already talking to your team, help with the problem there. Never ask about the review."
   },
   {
-    "text": "If a claim is untrue, address it and correct the inaccuracy.",
-    "href": "https://learn.g2.com/hubfs/Sell%20Microsite%20Files/How%20to%20Respond%20to%20Reviews%20One-Pager.pdf"
+    "step": "Share it with product",
+    "line": "Pass the reviewer's own words to whoever owns that part of the product."
   },
   {
-    "text": "Don't reply to vague, unactionable or rude reviews.",
-    "href": "https://learn.g2.com/hubfs/Sell%20Microsite%20Files/How%20to%20Respond%20to%20Reviews%20One-Pager.pdf"
-  },
-  {
-    "text": "Never be confrontational or pass blame, and share contact details for follow-up.",
-    "href": "https://learn.g2.com/actioning-customer-reviews"
+    "step": "Fix what keeps coming up",
+    "line": "When several reviews point at the same gap, it belongs on the roadmap."
   }
 ];

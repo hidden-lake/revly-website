@@ -12,7 +12,7 @@
 import React from 'react';
 import { Inline } from './blog-inline.jsx';
 import { CLAUDE_STEPS, CHATGPT_STEPS } from '../content/post-connect-review-data-ai.js';
-import { G2_RULES, G2_ADVICE, NEGATIVE_REVIEW_PATHS, REPLY_ANATOMY } from '../content/post-respond-to-negative-g2-review.js';
+import { NEGATIVE_REVIEW_PATHS, REPLY_ANATOMY, AI_REPLY_CHAT, AI_REPLY_REVLY, REPORT_STEPS, AFTER_REPLY } from '../content/post-respond-to-negative-g2-review.js';
 
 // ---------------------------------------------------------------- shared bits
 function Fig({ children, wide = true, className = '' }) {
@@ -1016,40 +1016,33 @@ function ChatgptConnectorSteps() {
 // Post 6: How to respond to a negative G2 review
 // =============================================================================
 
-// What G2 enforces on the left, what it only suggests on the right. Each line links
-// to the G2 page it comes from.
-function RuleLines({ items, dim }) {
-  return (
-    <ul className={`fig-list ${dim ? 'dim' : ''}`}>
-      {items.map((r) => (
-        <li key={r.text}>
-          <span>
-            {r.text}{' '}
-            <a className="fig-src" href={r.href} target="_blank" rel="noopener">Source</a>
-          </span>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-function G2RulesVsAdvice() {
+// Drafting replies with a chatbot versus in Revly. The left column is dimmed: same
+// job, more manual steps, repeated for every review.
+function AiReplyWorkflows() {
   return (
     <Fig>
       <div className="fig-split">
         <div className="fig-col">
-          <h4>What G2 requires</h4>
-          <div className="fig-sub">Guidelines and documentation. Enforced.</div>
-          <RuleLines items={G2_RULES} />
+          <h4>Pasting into a chatbot</h4>
+          <div className="fig-sub">For every review, on every platform</div>
+          <ul className="fig-list dim">
+            {AI_REPLY_CHAT.map((t) => <li key={t}><span>{t}</span></li>)}
+          </ul>
         </div>
         <div className="fig-col">
-          <h4>What G2 suggests</h4>
-          <div className="fig-sub">G2's own guides. Good advice, not enforced.</div>
-          <RuleLines items={G2_ADVICE} dim />
+          <h4>In Revly</h4>
+          <div className="fig-sub">Your tone is set once</div>
+          <ul className="fig-list">
+            {AI_REPLY_REVLY.map((t) => <li key={t}><span>{t}</span></li>)}
+          </ul>
         </div>
       </div>
     </Fig>
   );
+}
+
+function ReportSteps() {
+  return <NumberedSteps steps={REPORT_STEPS} />;
 }
 
 // Reply or report: each kind of negative review on the left, the action it gets on
@@ -1073,13 +1066,13 @@ function NegativeReviewPaths() {
   );
 }
 
-// The four parts of a reply, in order.
-function ReplyAnatomy() {
+// Four connected step cards, used for the parts of a reply and for what follows it.
+function StepCards({ steps }) {
   return (
     <Fig>
       <div className="fig-flow">
         <ol className="fig-setup fig-setup-4">
-          {REPLY_ANATOMY.map((s, i) => (
+          {steps.map((s, i) => (
             <li key={s.step}>
               <span className="n" aria-hidden="true">{i + 1}</span>
               <div className="t">{s.step}</div>
@@ -1090,6 +1083,14 @@ function ReplyAnatomy() {
       </div>
     </Fig>
   );
+}
+
+function ReplyAnatomy() {
+  return <StepCards steps={REPLY_ANATOMY} />;
+}
+
+function AfterReply() {
+  return <StepCards steps={AFTER_REPLY} />;
 }
 
 
@@ -1123,7 +1124,9 @@ const GRAPHICS = {
   'ai-trust-tiers': AiTrustTiers,
   'release-dates': ReleaseDates,
   'chase-order': ChaseOrder,
-  'g2-rules-vs-advice': G2RulesVsAdvice,
+  'ai-reply-workflows': AiReplyWorkflows,
+  'report-steps': ReportSteps,
+  'after-reply': AfterReply,
   'negative-review-paths': NegativeReviewPaths,
   'reply-anatomy': ReplyAnatomy,
 };
