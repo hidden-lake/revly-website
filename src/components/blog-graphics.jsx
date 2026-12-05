@@ -721,7 +721,7 @@ const BADGE_ROWS = [
     num: 'Yes, partly',
     key: true,
   },
-  { badge: 'Best Software Awards', from: 'Annual, published each February', how: 'Placement on an annual list', num: 'Disputed' },
+  { badge: 'Best Software Awards', from: 'Annual, published each February', how: 'Placement on an annual list, open to products with 10+ reviews in a category that year', num: 'Minimum only' },
 ];
 
 function BadgeMatrix() {
@@ -822,6 +822,31 @@ function AiTrustTiers() {
             </div>
           ))}
         </div>
+      </div>
+    </Fig>
+  );
+}
+
+const MARKETPLACE_BADGES = [
+  { n: 'Capterra', s: ['Ease of use', 'Rating', 'Shortlist', 'Value'] },
+  { n: 'Software Advice', s: ['Frontrunners', 'Most recommended', 'Rating'] },
+  { n: 'GetApp', s: ['Category leaders', 'Features and functionality', 'Rating'] },
+];
+
+// The three marketplace tabs on G2's badge page, with the badge types each one lists.
+function MarketplaceBadges() {
+  return (
+    <Fig>
+      <div className="fig-flow">
+        <div className="fig-tiles" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))' }}>
+          {MARKETPLACE_BADGES.map((m) => (
+            <div className="fig-tile" key={m.n}>
+              <div className="n" style={{ color: 'hsl(var(--primary))' }}>{m.n}</div>
+              {m.s.map((b) => <div className="s" key={b}>{b}</div>)}
+            </div>
+          ))}
+        </div>
+        <div className="fig-divider-note">Each marketplace awards its badges by its own methodology</div>
       </div>
     </Fig>
   );
@@ -1147,6 +1172,7 @@ const GRAPHICS = {
   'ai-trust-tiers': AiTrustTiers,
   'release-dates': ReleaseDates,
   'chase-order': ChaseOrder,
+  'marketplace-badges': MarketplaceBadges,
   'ai-reply-workflows': AiReplyWorkflows,
   'report-steps': ReportSteps,
   'after-reply': AfterReply,
