@@ -12,7 +12,7 @@
 import React from 'react';
 import { Inline } from './blog-inline.jsx';
 import { CLAUDE_STEPS, CHATGPT_STEPS } from '../content/post-connect-review-data-ai.js';
-import { REPLY_QUICK_ANSWERS, BRAND_SEARCH_RESULTS, AI_CITATION_SHARE, HOTEL_STUDY, WHAT_A_REPLY_SHOWS, REPLY_ROUTINE } from '../content/post-why-reply-to-reviews.js';
+import { REPLY_QUICK_ANSWERS, RATING_UPDATES, BRAND_SEARCH_RESULTS, AI_CITATION_SHARE, WHAT_A_REPLY_SHOWS, REPLY_ROUTINE } from '../content/post-responding-to-software-reviews.js';
 import { NEGATIVE_REVIEW_PATHS, REPLY_ANATOMY, AI_REPLY_CHAT, AI_REPLY_REVLY, REPORT_STEPS, AFTER_REPLY, QUICK_ANSWERS, REVIEW_REPLACED } from '../content/post-respond-to-negative-g2-review.js';
 
 // ---------------------------------------------------------------- shared bits
@@ -1148,7 +1148,7 @@ function AfterReply() {
 
 
 // =============================================================================
-// Post 7: Why reply to reviews
+// Post 7: Responding to software reviews
 // =============================================================================
 
 function ReplyQuickAnswers() {
@@ -1175,26 +1175,36 @@ function BrandSearchResults() {
   );
 }
 
-// Share of AI citations going to review and trust sites, as two bars on one scale.
-function AiCitationShare() {
-  const max = Math.max(...AI_CITATION_SHARE.map((r) => r.value));
+// Horizontal bars on one scale; the last row is highlighted.
+function HBars({ rows }) {
+  const max = Math.max(...rows.map((r) => r.value));
   return (
     <Fig>
       <div className="fig-flow">
         <div className="fig-hbars">
-          {AI_CITATION_SHARE.map((r, i) => (
+          {rows.map((r, i) => (
             <div className="fig-hbar-row" key={r.stage}>
               <div className="fig-hbar-label">{r.stage}</div>
               <div className="fig-hbar-track" aria-hidden="true">
-                <div className={`fig-hbar-fill ${i === AI_CITATION_SHARE.length - 1 ? 'hi' : ''}`} style={{ width: `${Math.max(3, (r.value / max) * 100)}%` }} />
+                <div className={`fig-hbar-fill ${i === rows.length - 1 ? 'hi' : ''}`} style={{ width: `${Math.max(3, (r.value / max) * 100)}%` }} />
               </div>
-              <div className={`fig-hbar-value ${i === AI_CITATION_SHARE.length - 1 ? 'hi' : ''}`}>{r.label}</div>
+              <div className={`fig-hbar-value ${i === rows.length - 1 ? 'hi' : ''}`}>{r.label}</div>
             </div>
           ))}
         </div>
       </div>
     </Fig>
   );
+}
+
+// Share of AI citations going to review and trust sites.
+function AiCitationShare() {
+  return <HBars rows={AI_CITATION_SHARE} />;
+}
+
+// Share of Google Play reviews whose rating went up, with and without a developer reply.
+function RatingUpdates() {
+  return <HBars rows={RATING_UPDATES} />;
 }
 
 function StatTiles({ items }) {
@@ -1212,10 +1222,6 @@ function StatTiles({ items }) {
       </div>
     </Fig>
   );
-}
-
-function HotelStudy() {
-  return <StatTiles items={HOTEL_STUDY} />;
 }
 
 function WhatAReplyShows() {
@@ -1266,7 +1272,7 @@ const GRAPHICS = {
   'reply-quick-answers': ReplyQuickAnswers,
   'brand-search-results': BrandSearchResults,
   'ai-citation-share': AiCitationShare,
-  'hotel-study': HotelStudy,
+  'rating-updates': RatingUpdates,
   'what-a-reply-shows': WhatAReplyShows,
   'reply-routine': ReplyRoutine,
   'negative-review-paths': NegativeReviewPaths,

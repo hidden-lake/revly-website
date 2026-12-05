@@ -272,7 +272,7 @@ export const blocks = [
   },
   {
     "type": "p",
-    "text": "Then keep an eye on coverage. A profile where every recent negative review has a calm, specific answer reads very differently to a buyer from one where the replies stopped months ago, which is [why replying to reviews matters](/blog/why-reply-to-reviews/) well beyond the one reviewer. If you use [Revly's connector for Claude or ChatGPT](/claude-mcp/), \"which G2 reviews under three stars have no response?\" is a question you can type in plain language."
+    "text": "Then keep an eye on coverage. A profile where every recent negative review has a calm, specific answer reads very differently to a buyer from one where the replies stopped months ago, which is [why replying to reviews matters](/blog/responding-to-software-reviews/) well beyond the one reviewer. If you use [Revly's connector for Claude or ChatGPT](/claude-mcp/), \"which G2 reviews under three stars have no response?\" is a question you can type in plain language."
   },
   {
     "type": "p",
