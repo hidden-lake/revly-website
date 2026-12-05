@@ -12,7 +12,7 @@
 import React from 'react';
 import { Inline } from './blog-inline.jsx';
 import { CLAUDE_STEPS, CHATGPT_STEPS } from '../content/post-connect-review-data-ai.js';
-import { NEGATIVE_REVIEW_PATHS, REPLY_ANATOMY, AI_REPLY_CHAT, AI_REPLY_REVLY, REPORT_STEPS, AFTER_REPLY } from '../content/post-respond-to-negative-g2-review.js';
+import { NEGATIVE_REVIEW_PATHS, REPLY_ANATOMY, AI_REPLY_CHAT, AI_REPLY_REVLY, REPORT_STEPS, AFTER_REPLY, QUICK_ANSWERS, REVIEW_REPLACED } from '../content/post-respond-to-negative-g2-review.js';
 
 // ---------------------------------------------------------------- shared bits
 function Fig({ children, wide = true, className = '' }) {
@@ -1071,7 +1071,7 @@ function StepCards({ steps }) {
   return (
     <Fig>
       <div className="fig-flow">
-        <ol className="fig-setup fig-setup-4">
+        <ol className={`fig-setup ${steps.length === 4 ? 'fig-setup-4' : ''}`}>
           {steps.map((s, i) => (
             <li key={s.step}>
               <span className="n" aria-hidden="true">{i + 1}</span>
@@ -1087,6 +1087,29 @@ function StepCards({ steps }) {
 
 function ReplyAnatomy() {
   return <StepCards steps={REPLY_ANATOMY} />;
+}
+
+function ReviewReplaced() {
+  return <StepCards steps={REVIEW_REPLACED} />;
+}
+
+// Four yes/no answers, the question small on top and the answer large.
+function QuickAnswers() {
+  return (
+    <Fig>
+      <div className="fig-flow">
+        <div className="fig-tiles fig-qa">
+          {QUICK_ANSWERS.map((x) => (
+            <div key={x.q} className={`fig-tile ${x.a === 'Yes' ? 'fig-conn-on' : ''}`}>
+              <div className="q">{x.q}</div>
+              <div className="n">{x.a}</div>
+              <div className="s">{x.s}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Fig>
+  );
 }
 
 function AfterReply() {
@@ -1127,6 +1150,8 @@ const GRAPHICS = {
   'ai-reply-workflows': AiReplyWorkflows,
   'report-steps': ReportSteps,
   'after-reply': AfterReply,
+  'review-replaced': ReviewReplaced,
+  'quick-answers': QuickAnswers,
   'negative-review-paths': NegativeReviewPaths,
   'reply-anatomy': ReplyAnatomy,
 };

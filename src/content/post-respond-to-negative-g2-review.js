@@ -8,7 +8,7 @@ export const meta = {
   "title": "How to respond to a negative G2 review",
   "metaTitle": "How to Respond to a Negative G2 Review: 4 Examples | Revly",
   "metaDescription": "Own the problem in a public reply and say what happens next. G2 won't remove a review for being negative. When to report it instead, and four example replies.",
-  "excerpt": "The reply goes up in public, and it should own the problem and say what happens next. G2 will not remove a review for being negative, and it forbids contacting the reviewer to get it changed. Below: when to report a review instead of replying, and four example replies.",
+  "excerpt": "Own the problem in public and say what happens next. When to report a review instead, four example replies you can adapt, and how AI can draft replies in your company's voice on every platform.",
   "description": "How to respond to a negative G2 review: how AI can draft replies in your company's voice, when to reply and when to use Report a Concern, the four parts of a good reply, and four example replies for common situations.",
   "author": "Revly team",
   "related": [
@@ -82,11 +82,16 @@ export const meta = {
 export const blocks = [
   {
     "type": "lead",
-    "text": "A two-star review has just appeared on your G2 profile, and someone on your team is already asking whether to answer it and what G2 will let you do about it. If your G2 profile is on a paid plan, you can reply in public under the review, and the reply should own the problem and say what happens next. G2 will not remove a review for being negative, and it forbids contacting the reviewer to get it changed."
+    "text": "A two-star review has just appeared on your G2 profile, and someone on your team is already asking whether to answer it and what G2 will let you do about it. If you're on a paid G2 plan, you can respond to a negative G2 review in public, right under it, and the reply should own the problem and say what happens next. G2 will not remove a review for being negative, and it forbids contacting the reviewer to get it changed."
   },
   {
     "type": "p",
     "text": "You are writing that reply for the next buyer who reads the review as much as for the person who wrote it. AI can take the first draft off your hands, as long as it writes in your company's voice and a person checks the facts before it goes up."
+  },
+  {
+    "type": "graphic",
+    "name": "quick-answers",
+    "caption": "From G2's [review activity documentation](https://documentation.g2.com/docs/review-activity), [community guidelines](https://legal.g2.com/community-guidelines) and [moderation documentation](https://documentation.g2.com/help/docs/reporting-a-review-for-moderation)."
   },
   {
     "type": "h2",
@@ -262,12 +267,21 @@ export const blocks = [
     "text": "Reviews also move after you answer them. G2's [review activity documentation](https://documentation.g2.com/docs/review-activity) says that when a reviewer submits a new review and G2 approves it, the new one replaces the old, and responses you posted on the older review don't carry over. If a reviewer you answered posts again, read the new review and reply to it fresh."
   },
   {
+    "type": "graphic",
+    "name": "review-replaced"
+  },
+  {
     "type": "p",
     "text": "Then keep an eye on coverage. A profile where every recent negative review has a calm, specific answer reads very differently to a buyer from one where the replies stopped months ago. If you use [Revly's connector for Claude or ChatGPT](/claude-mcp/), \"which G2 reviews under three stars have no response?\" is a question you can type in plain language."
   },
   {
     "type": "p",
     "text": "A single negative review also carries less weight over time than it feels like on the day. [G2 weights reviews on a decay curve](https://documentation.g2.com/docs/research-scoring-methodologies), so an older review drops to roughly 3% of its original weight after about three years. The same weighting applies to the satisfaction and market presence scores G2 plots on its Grid reports, where most of [the badges you can earn](/blog/g2-badges-explained/) come from. It is also why [a G2 review count needs steady topping up](/blog/how-many-g2-reviews-do-you-need/)."
+  },
+  {
+    "type": "graphic",
+    "name": "decay-curve",
+    "caption": "The decay G2 describes in its [research scoring methodologies](https://documentation.g2.com/docs/research-scoring-methodologies)."
   },
   {
     "type": "p",
@@ -357,6 +371,44 @@ export const NEGATIVE_REVIEW_PATHS = [
     "action": "Report a Concern",
     "detail": "Send G2 evidence. Any reply stays neutral and never guesses who wrote it.",
     "kind": "report"
+  }
+];
+
+export const QUICK_ANSWERS = [
+  {
+    "q": "Can you reply to it?",
+    "a": "Yes",
+    "s": "On a paid G2 profile"
+  },
+  {
+    "q": "Will G2 remove it for being negative?",
+    "a": "No",
+    "s": "Tone is no basis for removal"
+  },
+  {
+    "q": "Can you contact the reviewer about it?",
+    "a": "No",
+    "s": "Not to get the review changed"
+  },
+  {
+    "q": "Can you report it?",
+    "a": "Sometimes",
+    "s": "Only if it breaks G2's rules"
+  }
+];
+
+export const REVIEW_REPLACED = [
+  {
+    "step": "You reply to a review",
+    "line": "Your reply sits under that review on your profile."
+  },
+  {
+    "step": "The reviewer posts a new one",
+    "line": "Once G2 approves it, the new review replaces the old."
+  },
+  {
+    "step": "Your reply doesn't carry over",
+    "line": "Read the new review and reply to it fresh."
   }
 ];
 
