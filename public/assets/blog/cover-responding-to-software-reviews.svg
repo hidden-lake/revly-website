@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Hand-drawn illustration of a magnifying glass over a review card with a reply attached.">
+  <rect width="640" height="360" fill="#f4c243"/>
+  <g fill="none" stroke="#131313" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Review card with four of five stars -->
+    <path d="M118 74 C190 70 268 70 336 74 C340 112 340 150 336 186 C268 190 190 190 118 186 C114 150 114 112 118 74 Z"/>
+    <path d="M150 96 L154 107 L166 108 L157 115 L160 127 L150 121 L140 127 L143 115 L134 108 L146 107 Z" fill="#131313"/>
+    <path d="M190 96 L194 107 L206 108 L197 115 L200 127 L190 121 L180 127 L183 115 L174 108 L186 107 Z" fill="#131313"/>
+    <path d="M230 96 L234 107 L246 108 L237 115 L240 127 L230 121 L220 127 L223 115 L214 108 L226 107 Z" fill="#131313"/>
+    <path d="M270 96 L274 107 L286 108 L277 115 L280 127 L270 121 L260 127 L263 115 L254 108 L266 107 Z" fill="#131313"/>
+    <path d="M310 96 L314 107 L326 108 L317 115 L320 127 L310 121 L300 127 L303 115 L294 108 L306 107 Z" stroke-width="3.6"/>
+    <path d="M140 150 C190 149 250 149 312 150"/>
+    <path d="M140 168 C180 167 214 167 250 168"/>
+
+    <!-- Connector to the reply -->
+    <path d="M176 188 C176 206 178 220 182 232"/>
+
+    <!-- Reply bubble, indented under the review -->
+    <path d="M168 234 C226 230 300 230 362 234 C366 258 366 280 362 302 C300 306 226 306 168 302 C164 280 164 258 168 234 Z"/>
+    <path d="M190 258 C240 257 292 257 338 258"/>
+    <path d="M190 278 C222 277 252 277 284 278"/>
+
+    <!-- Magnifying glass over the reply's edge -->
+    <path d="M420 170 C460 169 492 201 492 241 C492 281 460 313 420 313 C380 313 348 281 348 241 C348 201 380 170 420 170 Z"/>
+    <path d="M374 214 C381 200 394 190 409 187" stroke-width="3.6"/>
+    <path d="M472 293 C488 308 502 322 516 336" stroke-width="10"/>
+  </g>
+</svg>

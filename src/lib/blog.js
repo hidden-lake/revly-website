@@ -13,6 +13,7 @@ import { meta as alternativesMeta, blocks as alternativesBlocks, faqs as alterna
 import { meta as mcpMeta, blocks as mcpBlocks, faqs as mcpFaqs } from '../content/post-connect-review-data-ai.js';
 import { meta as badgesMeta, blocks as badgesBlocks, faqs as badgesFaqs } from '../content/post-g2-badges-explained.js';
 import { meta as respondToNegativeG2ReviewMeta, blocks as respondToNegativeG2ReviewBlocks, faqs as respondToNegativeG2ReviewFaqs } from '../content/post-respond-to-negative-g2-review.js';
+import { meta as respondingToSoftwareReviewsMeta, blocks as respondingToSoftwareReviewsBlocks, faqs as respondingToSoftwareReviewsFaqs } from '../content/post-responding-to-software-reviews.js';
 
 export const POSTS = [
   { ...g2CapterraMeta, blocks: g2CapterraBlocks, faqs: g2CapterraFaqs },
@@ -21,6 +22,7 @@ export const POSTS = [
   { ...badgesMeta, blocks: badgesBlocks, faqs: badgesFaqs },
   { ...mcpMeta, blocks: mcpBlocks, faqs: mcpFaqs },
   { ...respondToNegativeG2ReviewMeta, blocks: respondToNegativeG2ReviewBlocks, faqs: respondToNegativeG2ReviewFaqs },
+  { ...respondingToSoftwareReviewsMeta, blocks: respondingToSoftwareReviewsBlocks, faqs: respondingToSoftwareReviewsFaqs },
 ];
 
 // Newest first on the index. Sorting on the ISO date rather than the display string.

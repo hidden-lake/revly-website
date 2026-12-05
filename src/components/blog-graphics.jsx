@@ -12,6 +12,7 @@
 import React from 'react';
 import { Inline } from './blog-inline.jsx';
 import { CLAUDE_STEPS, CHATGPT_STEPS } from '../content/post-connect-review-data-ai.js';
+import { REPLY_QUICK_ANSWERS, RATING_UPDATES, BRAND_SEARCH_RESULTS, AI_CITATION_SHARE, WHAT_A_REPLY_SHOWS, REPLY_ROUTINE } from '../content/post-responding-to-software-reviews.js';
 import { NEGATIVE_REVIEW_PATHS, REPLY_ANATOMY, AI_REPLY_CHAT, AI_REPLY_REVLY, REPORT_STEPS, AFTER_REPLY, QUICK_ANSWERS, REVIEW_REPLACED } from '../content/post-respond-to-negative-g2-review.js';
 
 // ---------------------------------------------------------------- shared bits
@@ -1119,13 +1120,13 @@ function ReviewReplaced() {
 }
 
 // Four yes/no answers, the question small on top and the answer large.
-function QuickAnswers() {
+function QaTiles({ items }) {
   return (
     <Fig>
       <div className="fig-flow">
         <div className="fig-tiles fig-qa">
-          {QUICK_ANSWERS.map((x) => (
-            <div key={x.q} className={`fig-tile ${x.a === 'Yes' ? 'fig-conn-on' : ''}`}>
+          {items.map((x) => (
+            <div key={x.q} className={`fig-tile ${x.a === 'Yes' || x.a === 'Always' ? 'fig-conn-on' : ''}`}>
               <div className="q">{x.q}</div>
               <div className="n">{x.a}</div>
               <div className="s">{x.s}</div>
@@ -1137,8 +1138,98 @@ function QuickAnswers() {
   );
 }
 
+function QuickAnswers() {
+  return <QaTiles items={QUICK_ANSWERS} />;
+}
+
 function AfterReply() {
   return <StepCards steps={AFTER_REPLY} />;
+}
+
+
+// =============================================================================
+// Post 7: Responding to software reviews
+// =============================================================================
+
+function ReplyQuickAnswers() {
+  return <QaTiles items={REPLY_QUICK_ANSWERS} />;
+}
+
+// One brand search, six kinds of result. Replies live on the three review profiles.
+function BrandSearchResults() {
+  return (
+    <Fig>
+      <div className="fig-flow">
+        <div className="fig-branch">
+          <div className="fig-source">Search: your brand + "reviews"</div>
+          <div className="fig-stem" aria-hidden="true" />
+          <div className="fig-fan">
+            {BRAND_SEARCH_RESULTS.map((r) => (
+              <span key={r.name} className={r.reply ? 'fig-dest' : 'fig-dest out'}>{r.name}</span>
+            ))}
+          </div>
+          <div className="fig-count">Your replies appear on every review profile</div>
+        </div>
+      </div>
+    </Fig>
+  );
+}
+
+// Horizontal bars on one scale; the last row is highlighted.
+function HBars({ rows }) {
+  const max = Math.max(...rows.map((r) => r.value));
+  return (
+    <Fig>
+      <div className="fig-flow">
+        <div className="fig-hbars">
+          {rows.map((r, i) => (
+            <div className="fig-hbar-row" key={r.stage}>
+              <div className="fig-hbar-label">{r.stage}</div>
+              <div className="fig-hbar-track" aria-hidden="true">
+                <div className={`fig-hbar-fill ${i === rows.length - 1 ? 'hi' : ''}`} style={{ width: `${Math.max(3, (r.value / max) * 100)}%` }} />
+              </div>
+              <div className={`fig-hbar-value ${i === rows.length - 1 ? 'hi' : ''}`}>{r.label}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Fig>
+  );
+}
+
+// Share of AI citations going to review and trust sites.
+function AiCitationShare() {
+  return <HBars rows={AI_CITATION_SHARE} />;
+}
+
+// Share of Google Play reviews whose rating went up, with and without a developer reply.
+function RatingUpdates() {
+  return <HBars rows={RATING_UPDATES} />;
+}
+
+function StatTiles({ items }) {
+  return (
+    <Fig>
+      <div className="fig-flow">
+        <div className="fig-tiles" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))' }}>
+          {items.map((t) => (
+            <div className="fig-tile" key={t.n}>
+              <div className="n" style={{ color: 'hsl(var(--primary))' }}>{t.n}</div>
+              <div className="s">{t.s}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Fig>
+  );
+}
+
+function WhatAReplyShows() {
+  return <StatTiles items={WHAT_A_REPLY_SHOWS} />;
+}
+
+function ReplyRoutine() {
+  return <StepCards steps={REPLY_ROUTINE} />;
 }
 
 
@@ -1178,6 +1269,12 @@ const GRAPHICS = {
   'after-reply': AfterReply,
   'review-replaced': ReviewReplaced,
   'quick-answers': QuickAnswers,
+  'reply-quick-answers': ReplyQuickAnswers,
+  'brand-search-results': BrandSearchResults,
+  'ai-citation-share': AiCitationShare,
+  'rating-updates': RatingUpdates,
+  'what-a-reply-shows': WhatAReplyShows,
+  'reply-routine': ReplyRoutine,
   'negative-review-paths': NegativeReviewPaths,
   'reply-anatomy': ReplyAnatomy,
 };
