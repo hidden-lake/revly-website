@@ -14,6 +14,7 @@ import { Inline } from './blog-inline.jsx';
 import { CLAUDE_STEPS, CHATGPT_STEPS } from '../content/post-connect-review-data-ai.js';
 import { REPLY_QUICK_ANSWERS, RATING_UPDATES, BRAND_SEARCH_RESULTS, AI_CITATION_SHARE, WHAT_A_REPLY_SHOWS, REPLY_ROUTINE } from '../content/post-responding-to-software-reviews.js';
 import { WHO_CAN_REVIEW, SHOPIFY_QUICK_ANSWERS, SHOPIFY_REVIEW_RULES, PROMPT_TIMELINE, SHOPIFY_ASK_PLAN, SHOPIFY_THRESHOLDS } from '../content/post-shopify-app-store-reviews.js';
+import { TOOL_QUICK_ANSWERS, SITES_VS_TOOLS, TOOL_ROWS, THREE_SITE_COST, TOOL_FIT } from '../content/post-review-management-software-for-saas.js';
 import { NEGATIVE_REVIEW_PATHS, REPLY_ANATOMY, AI_REPLY_CHAT, AI_REPLY_REVLY, REPORT_STEPS, AFTER_REPLY, QUICK_ANSWERS, REVIEW_REPLACED } from '../content/post-respond-to-negative-g2-review.js';
 
 // ---------------------------------------------------------------- shared bits
@@ -1121,11 +1122,11 @@ function ReviewReplaced() {
 }
 
 // Four yes/no answers, the question small on top and the answer large.
-function QaTiles({ items }) {
+function QaTiles({ items, className = '' }) {
   return (
     <Fig>
       <div className="fig-flow">
-        <div className="fig-tiles fig-qa">
+        <div className={`fig-tiles fig-qa ${className}`.trim()}>
           {items.map((x) => (
             <div key={x.q} className={`fig-tile ${x.a === 'Yes' || x.a === 'Always' ? 'fig-conn-on' : ''}`}>
               <div className="q">{x.q}</div>
@@ -1305,7 +1306,97 @@ function ShopifyThresholds() {
 }
 
 
+// =============================================================================
+// Post 9: Review management software for SaaS, compared
+// =============================================================================
+
+function ToolQuickAnswers() {
+  return <QaTiles items={TOOL_QUICK_ANSWERS} />;
+}
+
+// What a review site does on its own, next to what a tool adds across all of them.
+function SitesVsTools() {
+  return (
+    <Fig>
+      <div className="fig-split">
+        <div className="fig-col">
+          <h4>What a review site does</h4>
+          <div className="fig-sub">G2, Capterra, Trustpilot, each on its own</div>
+          <ul className="fig-list dim">
+            {SITES_VS_TOOLS.site.map((t) => <li key={t}><span>{t}</span></li>)}
+          </ul>
+        </div>
+        <div className="fig-col">
+          <h4>What a review management tool adds</h4>
+          <div className="fig-sub">Across every site at once</div>
+          <ul className="fig-list">
+            {SITES_VS_TOOLS.tool.map((t) => <li key={t}><span>{t}</span></li>)}
+          </ul>
+        </div>
+      </div>
+    </Fig>
+  );
+}
+
+// Seven options, the same five questions for each. Revly's row carries the highlight.
+function ToolComparison() {
+  return (
+    <Fig>
+      <div className="fig-scroll">
+        <table className="fig-table fig-table-wide">
+          <colgroup>
+            <col style={{ width: '17%' }} />
+            <col style={{ width: '22%' }} />
+            <col style={{ width: '23%' }} />
+            <col style={{ width: '19%' }} />
+            <col style={{ width: '19%' }} />
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col">Option</th>
+              <th scope="col">Review sites it covers</th>
+              <th scope="col">How it collects reviews</th>
+              <th scope="col">Replies</th>
+              <th scope="col">Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            {TOOL_ROWS.map((r) => (
+              <tr key={r.name} className={r.hi ? 'fig-row-hi' : ''}>
+                <th scope="row" style={{ textAlign: 'left' }}>
+                  <span className="fig-rowname">{r.name}</span>
+                  {r.note && <span className="fig-rownote">{r.note}</span>}
+                </th>
+                <td>{r.sites}</td>
+                <td>{r.collect}</td>
+                <td>{r.reply}</td>
+                <td>{r.price}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </Fig>
+  );
+}
+
+// Monthly cost for one product on G2, Capterra and Trustpilot.
+function ThreeSiteCost() {
+  return <HBars rows={THREE_SITE_COST} />;
+}
+
+// Tool names are long single words, so the tiles stack on narrow phones instead of overflowing.
+function ToolFit() {
+  return <QaTiles items={TOOL_FIT} className="fig-qa-names" />;
+}
+
+
 const GRAPHICS = {
+  'tool-quick-answers': ToolQuickAnswers,
+  'sites-vs-tools': SitesVsTools,
+  'tool-comparison': ToolComparison,
+  'three-site-cost': ThreeSiteCost,
+  'tool-fit': ToolFit,
   'shopify-quick-answers': ShopifyQuickAnswers,
   'who-can-review': WhoCanReview,
   'shopify-review-rules': ShopifyReviewRules,
