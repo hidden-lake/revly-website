@@ -115,7 +115,7 @@ const HERO_CONFIGS = {
   },
   manage: {
     chip: "REPLY TO ALL REVIEWS", chipClass: "chip-amber",
-    headline: <>Turn <span className="kw">a blank reply box</span> into an<br />on-brand response in <span className="pay">seconds.</span></>,
+    headline: <>Turn <span className="kw">a blank reply box</span> into an <br />on-brand response in <span className="pay">seconds.</span></>,
     lead: "Every review deserves a reply, but the blank box eats your day. Revly drafts a tailored, on-brand response you can review and send in one click.",
     ctas: <a className="btn btn-yellow btn-lg" href="/pricing/">Reply to every review faster</a>
   }

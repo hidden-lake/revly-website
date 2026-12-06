@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Navbar, Footer, Icon, BeforeAfterSlider, FAQ } from './components.jsx';
 import { Mock, useMounted } from './decorative.jsx';
 import { HOME_FAQ } from '../lib/faqs.js';
+import { PostCard } from './blog-index.jsx';
 gsap.registerPlugin(ScrollTrigger);
 
 const HOME_STAR = "M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z";
@@ -416,6 +417,25 @@ function HomeClosingCTA() {
     </section>);
 }
 
+// The three newest posts, passed in from index.astro (POSTS_BY_DATE) so the list updates
+// itself when a post goes out. Until Dec 2026 the homepage linked only to /blog/, and
+// Google found the posts but left them unindexed. Same card as the blog index.
+function FromTheBlog({ posts }) {
+  if (!posts || posts.length === 0) return null;
+  return (
+    <section className="section" style={{ background: "hsl(var(--card))" }}>
+      <div className="container-x">
+        <h2 className="h2" style={{ textAlign: "center", marginBottom: "2.5rem" }}>From the blog</h2>
+        <div className="grid-3">
+          {posts.map((p) => <PostCard key={p.slug} post={p} />)}
+        </div>
+        <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
+          <a className="btn btn-outline" href="/blog/">All posts</a>
+        </div>
+      </div>
+    </section>);
+}
+
 export function HomeMotion() {
   React.useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -435,7 +455,7 @@ export function HomeMotion() {
   return null;
 }
 
-export function Index() {
+export function Index({ latestPosts }) {
   return <>
     <Navbar />
     <main>
@@ -448,6 +468,7 @@ export function Index() {
       <WhoItsFor />
       <FAQ items={HOME_FAQ} />
       <HomeClosingCTA />
+      <FromTheBlog posts={latestPosts} />
     </main>
     <Footer />
   </>;

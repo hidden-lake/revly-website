@@ -264,7 +264,7 @@ export function LearnSection({ posts }) {
     <section className="section" style={{ background: "hsl(var(--card))" }}>
       <div className="container-x">
         <h2 className="h2" style={{ textAlign: "center", marginBottom: "2.5rem" }}>Learn</h2>
-        <div className="learn-grid">
+        <div className={"learn-grid" + (posts.length === 2 ? " learn-grid-2" : "")}>
           {posts.map((p) =>
           <a key={p.slug} href={`/blog/${p.slug}/`} className="card bl-card">
               <div className="bl-cover">

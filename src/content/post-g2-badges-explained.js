@@ -75,7 +75,7 @@ export const blocks = [
   },
   {
     type: 'p',
-    text: 'None of this applies until your product is in a Grid Report, which takes 10 reviews in a single category. [Those ten also fade](/blog/how-many-g2-reviews-do-you-need/), because G2 weights reviews on a decay curve that drops them to roughly 3% of their original value after three years.',
+    text: 'None of this applies until your product is in a Grid Report, which takes 10 reviews in a single category. Those ten also fade, which changes [how many G2 reviews you need](/blog/how-many-g2-reviews-do-you-need/), because G2 weights reviews on a decay curve that drops them to roughly 3% of their original value after three years.',
   },
 
   { type: 'h2', text: 'Since Summer 2025, displaying a badge requires a paid plan' },

@@ -116,6 +116,9 @@ export function Pricing() {
               </div>
             ))}
           </div>
+          <p style={{textAlign:"center", marginTop:"2.5rem", color:"hsl(var(--foreground)/0.7)"}}>
+            Not sure how many reviews you need? See <a href="/blog/how-many-g2-reviews-do-you-need/" style={{color:"hsl(var(--primary-text))", fontWeight:600, textDecoration:"underline"}}>how many G2 reviews you actually need</a>.
+          </p>
         </div>
       </section>
 
