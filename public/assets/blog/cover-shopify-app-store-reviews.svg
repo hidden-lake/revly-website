@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Hand-drawn illustration of a shopping bag with a large star on the front.">
+  <rect width="640" height="360" fill="#f1057a"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -8)">
+
+    <!-- Shopping bag, centred -->
+    <path d="M214 120 C282 116 358 116 426 120 C432 186 436 248 438 310 C360 315 280 315 202 310 C204 248 208 186 214 120 Z"/>
+    <path d="M272 140 C270 94 290 62 320 62 C350 62 370 94 368 140"/>
+    <circle cx="272" cy="146" r="5" fill="#ffffff"/>
+    <circle cx="368" cy="146" r="5" fill="#ffffff"/>
+
+    <!-- One large star on the front -->
+    <path d="M320 166 C325 180 330 193 335 206 C349 206 363 207 377 207 C366 216 355 225 344 234 C348 248 351 261 355 275 C343 267 332 259 320 251 C308 259 297 267 285 275 C289 261 292 248 296 234 C285 225 274 216 263 207 C277 207 291 206 305 206 C310 193 315 180 320 166 Z"/>
+  </g>
+</svg>

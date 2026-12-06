@@ -436,3 +436,19 @@
 .fig-hbar-fill.hi { background: hsl(var(--primary)); }
 .fig-hbar-value { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.1rem; color: hsl(var(--foreground)/0.5); }
 .fig-hbar-value.hi { color: hsl(var(--primary)); }
+
+/* Timeline: one year per row, a dot per review prompt (Shopify App Store post) */
+.fig-timeline { display: flex; flex-direction: column; gap: 1.4rem; }
+.fig-tl-row { display: grid; grid-template-columns: 1fr; gap: .55rem; }
+@media (min-width: 720px) {
+  .fig-tl-row { grid-template-columns: 9.5rem 1fr; align-items: center; column-gap: 1.2rem; }
+  .fig-tl-note { grid-column: 2; }
+}
+.fig-tl-label { font-weight: 700; font-size: .92rem; color: hsl(var(--foreground)); }
+.fig-tl-track { position: relative; height: .5rem; border-radius: 999px; background: hsl(var(--muted)); margin: .4rem 1.5rem 1.7rem; }
+.fig-tl-dot { position: absolute; top: 50%; width: 1.05rem; height: 1.05rem; border-radius: 50%; transform: translate(-50%, -50%); background: hsl(var(--foreground)/0.35); border: 2px solid hsl(var(--background)); }
+.fig-tl-dot.hi { background: hsl(var(--primary)); }
+.fig-tl-day { position: absolute; top: 1.15rem; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: .74rem; color: hsl(var(--foreground)/0.7); }
+.fig-tl-end { position: absolute; right: 0; top: 1.15rem; transform: translateX(50%); white-space: nowrap; font-size: .74rem; color: hsl(var(--foreground)/0.45); }
+.fig-tl-note { font-size: .86rem; color: hsl(var(--foreground)/0.7); }
+.fig-tl-note.hi { color: hsl(var(--primary)); font-weight: 600; }
