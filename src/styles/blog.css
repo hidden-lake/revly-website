@@ -387,6 +387,7 @@
 .learn-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
 @media (min-width: 760px) { .learn-grid { grid-template-columns: repeat(3, 1fr); } }
 .learn-grid .bl-card h3 { font-size: 1.15rem; }
+@media (min-width: 760px) { .learn-grid-2 { grid-template-columns: repeat(2, 1fr); max-width: 860px; margin: 0 auto; } }
 .learn-cta { margin-left: auto; color: hsl(var(--primary-text)); font-weight: 700; }
 .learn-grid .bl-meta span::after { content: ""; }
 

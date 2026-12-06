@@ -3,6 +3,10 @@ import Base from '../layouts/Base.astro';
 import { Index } from '../components/home.jsx';
 import { softwareApplicationSchema, faqPageSchema, webPageSchema, SITE_DESCRIPTION } from '../lib/seo.js';
 import { HOME_FAQ } from '../lib/faqs.js';
+import { POSTS_BY_DATE, postCard } from '../lib/blog.js';
+
+// Card metadata only, so the article bodies never ship in the homepage's JavaScript.
+const latestPosts = POSTS_BY_DATE.slice(0, 3).map(postCard);
 
 const jsonLd = [
   softwareApplicationSchema(),
@@ -46,5 +50,5 @@ const jsonLd = [
       ev.forEach(function(e){w.addEventListener(e,l,{passive:true});});})();
     </script>
   </Fragment>
-  <Index client:load />
+  <Index latestPosts={latestPosts} client:load />
 </Base>

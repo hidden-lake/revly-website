@@ -51,6 +51,11 @@ export function BlogIndex({ posts }) {
                   <span className="bl-h1-sub">How the review platforms actually work</span>
                 </h1>
                 <p>
+                  Practical guides for software companies that want their reviews to pull more weight
+                  in the buying process. We look at how the major review platforms work, from G2 and
+                  Capterra to the app marketplaces, and turn their rules into steps you can act on.
+                </p>
+                <p>
                   What we find in the review platforms' own documentation, checked against the source
                   and written down before we forget it.
                 </p>
