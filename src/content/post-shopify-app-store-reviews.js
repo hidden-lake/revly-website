@@ -22,7 +22,7 @@ export const meta = {
   "dateDisplay": "6 December 2026",
   "readTime": "7 min read",
   "cover": "/assets/blog/cover-shopify-app-store-reviews.svg",
-  "coverAlt": "Hand-drawn illustration of a shopping bag with a star rating card beside it.",
+  "coverAlt": "Hand-drawn illustration of a shopping bag with a large star on the front.",
   "featured": false,
   "keywords": "shopify app store reviews, how to get shopify app reviews, shopify app reviews, shopify app review rules, shopify app review incentives, shopify reviews api limit, ask merchants for app reviews, built for shopify reviews",
   "about": [
