@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Hand-drawn illustration of a shopping bag with a star rating card beside it.">
+  <rect width="640" height="360" fill="#f1057a"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Shopping bag -->
+    <path d="M128 132 C190 128 262 128 318 132 C324 196 328 252 330 304 C258 309 186 309 116 304 C118 252 122 196 128 132 Z"/>
+    <path d="M178 150 C176 112 194 84 222 84 C250 84 268 112 266 150"/>
+    <circle cx="178" cy="156" r="5" fill="#ffffff"/>
+    <circle cx="266" cy="156" r="5" fill="#ffffff"/>
+
+    <!-- App tile on the bag -->
+    <path d="M190 206 C212 204 234 204 256 206 C258 228 258 248 256 268 C234 270 212 270 190 268 C188 248 188 228 190 206 Z"/>
+    <path d="M206 236 C216 235 230 235 240 236" stroke-width="3.6"/>
+
+    <!-- Rating card -->
+    <path d="M372 92 C432 88 492 88 548 92 C552 128 552 162 548 196 C492 200 432 200 372 196 C368 162 368 128 372 92 Z"/>
+    <path d="M400 128 L404 139 L416 140 L407 147 L410 159 L400 153 L390 159 L393 147 L384 140 L396 139 Z" fill="#ffffff"/>
+    <path d="M436 128 L440 139 L452 140 L443 147 L446 159 L436 153 L426 159 L429 147 L420 140 L432 139 Z" fill="#ffffff"/>
+    <path d="M472 128 L476 139 L488 140 L479 147 L482 159 L472 153 L462 159 L465 147 L456 140 L468 139 Z" fill="#ffffff"/>
+    <path d="M508 128 L512 139 L524 140 L515 147 L518 159 L508 153 L498 159 L501 147 L492 140 L504 139 Z" stroke-width="3.6"/>
+    <path d="M400 178 C440 177 480 177 520 178" stroke-width="3.6"/>
+
+    <!-- Calendar marks: three prompts a year -->
+    <path d="M372 252 C432 249 492 249 548 252"/>
+    <path d="M380 240 L380 264"/>
+    <path d="M440 240 L440 264"/>
+    <path d="M500 240 L500 264"/>
+    <path d="M540 244 L540 260" stroke-width="3"/>
+  </g>
+</svg>

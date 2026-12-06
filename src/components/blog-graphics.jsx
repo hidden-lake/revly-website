@@ -13,6 +13,7 @@ import React from 'react';
 import { Inline } from './blog-inline.jsx';
 import { CLAUDE_STEPS, CHATGPT_STEPS } from '../content/post-connect-review-data-ai.js';
 import { REPLY_QUICK_ANSWERS, RATING_UPDATES, BRAND_SEARCH_RESULTS, AI_CITATION_SHARE, WHAT_A_REPLY_SHOWS, REPLY_ROUTINE } from '../content/post-responding-to-software-reviews.js';
+import { WHO_CAN_REVIEW, SHOPIFY_QUICK_ANSWERS, SHOPIFY_REVIEW_RULES, PROMPT_TIMELINE, SHOPIFY_ASK_PLAN, SHOPIFY_THRESHOLDS } from '../content/post-shopify-app-store-reviews.js';
 import { NEGATIVE_REVIEW_PATHS, REPLY_ANATOMY, AI_REPLY_CHAT, AI_REPLY_REVLY, REPORT_STEPS, AFTER_REPLY, QUICK_ANSWERS, REVIEW_REPLACED } from '../content/post-respond-to-negative-g2-review.js';
 
 // ---------------------------------------------------------------- shared bits
@@ -1233,7 +1234,84 @@ function ReplyRoutine() {
 }
 
 
+// =============================================================================
+// Post 8: Shopify App Store reviews
+// =============================================================================
+
+function ShopifyQuickAnswers() {
+  return <QaTiles items={SHOPIFY_QUICK_ANSWERS} />;
+}
+
+// What Shopify allows next to what it bans. The banned column carries the warning dot.
+function ShopifyReviewRules() {
+  return (
+    <Fig>
+      <div className="fig-split">
+        <div className="fig-col">
+          <h4>Shopify allows</h4>
+          <ul className="fig-list">
+            {SHOPIFY_REVIEW_RULES.allowed.map((t) => <li key={t}><span>{t}</span></li>)}
+          </ul>
+        </div>
+        <div className="fig-col">
+          <h4>Shopify bans</h4>
+          <ul className="fig-list warn">
+            {SHOPIFY_REVIEW_RULES.banned.map((t) => <li key={t}><span>{t}</span></li>)}
+          </ul>
+        </div>
+      </div>
+    </Fig>
+  );
+}
+
+// One year as a bar per row, a dot for each review prompt. Every dot carries its day
+// as text, and the row's note states the outcome in words.
+function PromptTimeline() {
+  const last = PROMPT_TIMELINE.length - 1;
+  return (
+    <Fig>
+      <div className="fig-flow">
+        <div className="fig-timeline">
+          {PROMPT_TIMELINE.map((row, i) => (
+            <div className="fig-tl-row" key={row.label}>
+              <div className="fig-tl-label">{row.label}</div>
+              <div className="fig-tl-track">
+                {row.days.map((d) => (
+                  <span key={d} className={`fig-tl-dot ${i === last ? 'hi' : ''}`} style={{ left: `${((d - 1) / 364) * 100}%` }}>
+                    <span className="fig-tl-day">Day {d}</span>
+                  </span>
+                ))}
+                <span className="fig-tl-end">Day 365</span>
+              </div>
+              <div className={`fig-tl-note ${i === last ? 'hi' : ''}`}>{row.note}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Fig>
+  );
+}
+
+function WhoCanReview() {
+  return <QaTiles items={WHO_CAN_REVIEW} />;
+}
+
+function ShopifyAskPlan() {
+  return <StepCards steps={SHOPIFY_ASK_PLAN} />;
+}
+
+function ShopifyThresholds() {
+  return <StatTiles items={SHOPIFY_THRESHOLDS} />;
+}
+
+
 const GRAPHICS = {
+  'shopify-quick-answers': ShopifyQuickAnswers,
+  'who-can-review': WhoCanReview,
+  'shopify-review-rules': ShopifyReviewRules,
+  'prompt-timeline': PromptTimeline,
+  'shopify-ask-plan': ShopifyAskPlan,
+  'shopify-thresholds': ShopifyThresholds,
   'mcp-plans': McpPlans,
   'platform-connectors': PlatformConnectors,
   'one-connector': OneConnector,
