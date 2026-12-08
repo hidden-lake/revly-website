@@ -26,8 +26,6 @@ export const Icon = ({ name, size = 24, className = "" }) => {
 };
 
 // ---------- Navbar ----------
-// Product menu label: [before, bold, after].
-const ProductLabel = ({ label: [pre, bold, post] }) => <>{pre}<strong>{bold}</strong>{post}</>;
 
 export function Navbar() {
   const [productOpen, setProductOpen] = useState(false);
@@ -44,13 +42,12 @@ export function Navbar() {
     return () => document.removeEventListener("click", onClick);
   }, []);
   const productLinks = [
-  // label = [before, bold, after]: the bold part is the word a scanning eye looks for.
-  { to: "/collect-quality-reviews/", label: ["", "Collect", " Quality Reviews"] },
-  { to: "/monitor-platforms/", label: ["", "Monitor", " Multiple Review Platforms"] },
-  { to: "/manage-review-responses/", label: ["", "Manage", " Review Responses"] },
-  { to: "/review-widgets/", label: ["", "Display", " Reviews On Your Site"] },
-  { to: "/claude-mcp/", label: ["", "Connect", " to Claude or ChatGPT"] },
-  { to: "/slack/", label: ["Get ", "Slack Notifications", " for Reviews"] }];
+  { to: "/collect-quality-reviews/", label: "Collect" },
+  { to: "/monitor-platforms/", label: "Monitor" },
+  { to: "/manage-review-responses/", label: "Respond" },
+  { to: "/review-widgets/", label: "Display" },
+  { to: "/claude-mcp/", label: "Claude & ChatGPT Connector" },
+  { to: "/slack/", label: "Slack notifications" }];
   const useCasesLinks = [
   { to: "/use-cases/saas/", label: "SaaS teams" },
   { to: "/use-cases/agencies/", label: "Agencies" }];
@@ -69,7 +66,7 @@ export function Navbar() {
             {productOpen &&
             <div className="dropdown">
                 {productLinks.map((l) =>
-              <a key={l.to} href={l.to} onClick={() => setProductOpen(false)}><ProductLabel label={l.label} /></a>
+              <a key={l.to} href={l.to} onClick={() => setProductOpen(false)}>{l.label}</a>
               )}
               </div>
             }
@@ -98,7 +95,7 @@ export function Navbar() {
       {mobileOpen &&
       <div className="show-md" style={{ borderTop: "1px solid hsl(var(--border))", background: "hsl(var(--card))", padding: "1rem 1.5rem" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: ".25rem" }}>
-            {productLinks.map((l) => <a key={l.to} href={l.to} onClick={() => setMobileOpen(false)} style={{ padding: ".5rem 0" }}><ProductLabel label={l.label} /></a>)}
+            {productLinks.map((l) => <a key={l.to} href={l.to} onClick={() => setMobileOpen(false)} style={{ padding: ".5rem 0" }}>{l.label}</a>)}
             <div style={{ height: "1px", background: "hsl(var(--border))", margin: ".4rem 0" }} />
             {useCasesLinks.map((l) => <a key={l.to} href={l.to} onClick={() => setMobileOpen(false)} style={{ padding: ".5rem 0" }}>{l.label}</a>)}
             <a href="/pricing/" onClick={() => setMobileOpen(false)} style={{ padding: ".5rem 0" }}>Pricing</a>
@@ -151,6 +148,7 @@ export function Footer() {
           "G2",
           "Trustpilot",
           "Shopify App Marketplace",
+          "Apple App Store",
           "WordPress Plugin Marketplace",
           "WooCommerce Marketplace",
           "Xero Marketplace",

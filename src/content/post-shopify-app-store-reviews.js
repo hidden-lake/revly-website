@@ -234,7 +234,7 @@ export const faqs = [
   },
   {
     "q": "Can Revly track Shopify App Store reviews?",
-    "a": "Yes. Revly monitors the Shopify App Marketplace alongside G2, Capterra, Trustpilot, the WordPress Plugin Marketplace, WooCommerce, Xero and QuickBooks marketplaces in one dashboard. Paid plans post new, edited and removed reviews to Slack and draft replies in your company's voice, which a person on your team posts. The free review health check scans any Shopify listing."
+    "a": "Yes. Revly monitors the Shopify App Marketplace alongside the Apple App Store, G2, Capterra, Trustpilot, the WordPress Plugin Marketplace, WooCommerce, Xero and QuickBooks marketplaces in one dashboard. Paid plans post new, edited and removed reviews to Slack and draft replies in your company's voice, which a person on your team posts. The free review health check scans any Shopify listing."
   }
 ];
 
