@@ -40,8 +40,8 @@ const COMPARE = [
   { section: "Review Monitoring", rows: [
     ["Review monitoring", "Every day", "Every 6 hours", "Every 2 hours", "Every 2 hours"],
     ["AI response suggestions", "—", "✓", "✓", "✓"],
-    ["App Store replies from Revly", "—", "✓", "✓", "✓"],
-    ["App Store auto-reply", "—", "—", "✓", "✓"],
+    ["Apple App Store replies from Revly", "—", "✓", "✓", "✓"],
+    ["Apple App Store auto-reply", "—", "—", "✓", "✓"],
     ["AI sentiment analysis", "—", "✓", "✓", "✓"],
   ]},
   { section: "Review Collection", rows: [

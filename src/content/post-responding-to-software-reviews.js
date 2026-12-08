@@ -250,7 +250,7 @@ export const faqs = [
   },
   {
     "q": "Can you ask a reviewer to update their review after you fix the problem?",
-    "a": "Sometimes, depending on the platform. On the App Store, Apple notifies the reviewer when you respond, and they can update the review themselves. G2's community guidelines forbid contacting a reviewer to influence or pressure them into changing it, so on G2, reply publicly with what you fixed and let the reviewer decide."
+    "a": "Sometimes, depending on the platform. On the Apple App Store, Apple notifies the reviewer when you respond, and they can update the review themselves. G2's community guidelines forbid contacting a reviewer to influence or pressure them into changing it, so on G2, reply publicly with what you fixed and let the reviewer decide."
   },
   {
     "q": "Can Revly reply to reviews for you?",

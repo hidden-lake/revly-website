@@ -102,7 +102,7 @@ export function RespScrolly() {
             <div className="stepA" data-step="0"><span className="n">1</span><h3>Every review in one place</h3><p>Revly pulls reviews from G2, Capterra, Trustpilot and the app marketplaces into one dashboard, and posts each new one to Slack.</p></div>
             <div className="stepA" data-step="1"><span className="n">2</span><h3>Filter to what needs a reply</h3><p>See exactly what's waiting. No manual triage, no platform you forgot to check.</p></div>
             <div className="stepA" data-step="2"><span className="n">3</span><h3>Draft with AI, in your voice</h3><p>Revly suggests a reply matched to your brand voice from the first line. Edit it, or send it as-is.</p></div>
-            <div className="stepA" data-step="3"><span className="n">4</span><h3>Go straight there to post</h3><p>One click takes you to the review on the platform. App Store replies post right from Revly.</p></div>
+            <div className="stepA" data-step="3"><span className="n">4</span><h3>Go straight there to post</h3><p>One click takes you to the review on the platform. Apple App Store replies post right from Revly.</p></div>
           </div>
         </div>
       </div>
