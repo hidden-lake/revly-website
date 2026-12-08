@@ -13,13 +13,13 @@ const PLANS = [
     name: "Core", price: "$41", priceSub: "/mo", desc: "For growing businesses",
     sub: "$49 billed monthly",
     bullets: ["5 channels, 3 collection links","200 collected reviews/month","AI enhancement, sentiment & responses","Custom branding & incentives","Reports, widget & notifications"],
-    cta: { label: "Get started", href: "https://app.revly.io/signup?plan=pro" }, popular: true,
+    cta: { label: "Get started", href: "https://app.revly.io/signup?plan=core" }, popular: true,
   },
   {
     name: "Team", price: "$84", priceSub: "/mo", desc: "For teams at scale",
     sub: "$99 billed monthly",
     bullets: ["15 channels, 10 collection links","1,000 collected reviews/month","Unlimited team members","Everything in Core, plus API & integrations","Custom domain & white-label"],
-    cta: { label: "Get started", href: "https://app.revly.io/signup?plan=business" }, variant: "outline",
+    cta: { label: "Get started", href: "https://app.revly.io/signup?plan=team" }, variant: "outline",
   },
   {
     name: "Agency", price: "Custom", priceSub: "", desc: "For agencies managing clients",
@@ -80,8 +80,25 @@ export function CmpCell({ value }) {
   return <span>{value}</span>;
 }
 
+// What a known promo code gives, shown on the pricing page when a visitor
+// arrives with ?promo=CODE (Base.astro carries the code to every signup link).
+const PROMO_OFFERS = {
+  PILOT3: "your first 3 months of Core are free when you pay monthly",
+};
+
+function readPromo() {
+  try {
+    return window.sessionStorage.getItem("revlyPromo");
+  } catch {
+    return null;
+  }
+}
+
 export function Pricing() {
   const FAQS = PRICING_FAQ;
+  const [promo, setPromo] = React.useState(null);
+  React.useEffect(() => { setPromo(readPromo()); }, []);
+  const offer = promo && PROMO_OFFERS[promo.toUpperCase()];
 
   return (<>
     <Navbar/>
@@ -90,6 +107,11 @@ export function Pricing() {
         <div className="container-x" style={{textAlign:"center", maxWidth:"720px"}}>
           <h1 className="h1">Simple, transparent pricing</h1>
           <p className="lead" style={{marginTop:"1.25rem"}}>Start free. No per-seat pricing, no hidden fees.</p>
+          {promo && (
+            <p role="status" style={{marginTop:"1.5rem", display:"inline-block", background:"white", border:"1px solid hsl(var(--primary)/0.35)", borderRadius:"12px", padding:".6rem 1.1rem", fontSize:".95rem"}}>
+              Code <strong>{promo}</strong> applied{offer ? <>: {offer}.</> : "."} It's added at checkout.
+            </p>
+          )}
         </div>
       </section>
 

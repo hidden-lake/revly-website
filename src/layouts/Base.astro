@@ -92,6 +92,28 @@ const serializeJsonLd = (value) =>
   <slot name="head"/>
 </head>
 <body>
+  <!-- Promo codes: a visitor who lands on any page with ?promo=CODE keeps the
+       code for the visit, and every "sign up" link into the app carries it, so
+       app.revly.io applies it at Stripe checkout (the app reads ?promo on
+       /signup). The link is rewritten at the moment it's used rather than on
+       load, so React re-renders can't drop it. -->
+  <script is:inline>
+    (function(){
+      var KEY='revlyPromo', code=null;
+      try{
+        var q=new URLSearchParams(location.search).get('promo');
+        if(q && /^[A-Za-z0-9_-]{1,40}$/.test(q)){ sessionStorage.setItem(KEY,q); }
+        code=sessionStorage.getItem(KEY);
+      }catch(e){}
+      if(!code) return;
+      function tag(e){
+        var a=e.target && e.target.closest && e.target.closest('a[href^="https://app.revly.io/signup"]');
+        if(!a) return;
+        try{ var u=new URL(a.href); if(!u.searchParams.get('promo')){ u.searchParams.set('promo',code); a.href=u.toString(); } }catch(err){}
+      }
+      ['pointerdown','focusin','click','auxclick','contextmenu'].forEach(function(t){ document.addEventListener(t,tag,true); });
+    })();
+  </script>
   <slot/>
 </body>
 </html>
