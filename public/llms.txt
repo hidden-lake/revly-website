@@ -19,7 +19,7 @@ behalf or posts without their approval.
 
 - [Collect quality reviews](https://revly.io/collect-quality-reviews/): one link that checks in with the customer, routes anyone who needs help to your team, and helps everyone else write a detailed review on the right platform
 - [Monitor review platforms](https://revly.io/monitor-platforms/): every platform in one dashboard, with every new review posted to Slack
-- [Manage review responses](https://revly.io/manage-review-responses/): AI-drafted replies in your voice, posted straight from Revly on the Apple App Store, with optional auto-reply on Team and Agency
+- [Manage review responses](https://revly.io/manage-review-responses/): AI-drafted replies in your voice, posted straight from Revly on the Apple App Store, with optional auto-reply from Core up
 - [Display reviews on your site](https://revly.io/review-widgets/): embeddable, self-updating review widgets
 - [Query your review data with AI](https://revly.io/claude-mcp/): Revly MCP server for Claude and ChatGPT
 - [Slack notifications](https://revly.io/slack/): the Revly Slack app, what it posts and the permissions it asks for
