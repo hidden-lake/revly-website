@@ -17,9 +17,9 @@ export const meta = {
     "respond-to-negative-g2-review"
   ],
   "category": "Review management",
-  "datePublished": "2026-12-07",
-  "dateModified": "2026-12-07",
-  "dateDisplay": "7 December 2026",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "dateDisplay": "8 December 2026",
   "readTime": "7 min read",
   "cover": "/assets/blog/cover-review-management-software-for-saas.svg",
   "coverAlt": "Hand-drawn illustration of three review cards joined by one line into a single panel.",
