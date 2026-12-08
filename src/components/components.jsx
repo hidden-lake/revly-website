@@ -151,6 +151,7 @@ export function Footer() {
           "G2",
           "Trustpilot",
           "Shopify App Marketplace",
+          "Apple App Store",
           "WordPress Plugin Marketplace",
           "WooCommerce Marketplace",
           "Xero Marketplace",

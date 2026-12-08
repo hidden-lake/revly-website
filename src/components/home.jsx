@@ -133,6 +133,7 @@ function TrustMarquee() {
     ["/assets/logos/capterra.png", "Capterra", "", 361, 127],
     ["/assets/logos/trustpilot.png", "Trustpilot", "", 450, 111],
     ["/assets/logos/shopify.png", "Shopify", "lg", 276, 138],
+    ["/assets/logos/appstore.png", "Apple App Store", "", 505, 138],
     ["/assets/logos/woo.png", "WooCommerce", "sm", 450, 117],
     ["/assets/logos/wordpress.png", "WordPress", "", 450, 102],
     ["/assets/logos/xero.png", "Xero", "", 276, 138],

@@ -8,7 +8,7 @@ Currency: USD. Monthly prices shown are the annual-billing rate; the monthly-bil
 rate is listed where it differs. Start free, no card required.
 
 Pricing page: https://revly.io/pricing/
-Last updated: 2026-11-22
+Last updated: 2026-12-08
 
 ## Free
 
@@ -31,7 +31,7 @@ Last updated: 2026-11-22
 - Collected reviews: 200/month
 - Team members: 3
 - Review monitoring: every 6 hours
-- Included: AI review enhancement, AI response suggestions, AI sentiment analysis, custom branding, incentives, reports, review widget, notifications
+- Included: AI review enhancement, AI response suggestions, App Store replies from Revly, AI sentiment analysis, custom branding, incentives, reports, review widget, notifications
 
 ## Team
 
@@ -42,7 +42,7 @@ Last updated: 2026-11-22
 - Collected reviews: 1,000/month
 - Team members: unlimited
 - Review monitoring: every 2 hours
-- Included: everything in Core, plus API access, integrations, MCP access for Claude and ChatGPT, automatic incentive fulfillment, custom domain, white-label
+- Included: everything in Core, plus App Store auto-reply, API access, integrations, MCP access for Claude and ChatGPT, automatic incentive fulfillment, custom domain, white-label
 
 ## Agency
 
@@ -65,5 +65,5 @@ Last updated: 2026-11-22
 
 ## Monitored platforms
 
-G2, Capterra, Trustpilot, Shopify App Marketplace, WordPress Plugin Marketplace,
-WooCommerce Marketplace, Xero Marketplace, QuickBooks Marketplace.
+G2, Capterra, Trustpilot, Shopify App Marketplace, Apple App Store, WordPress Plugin
+Marketplace, WooCommerce Marketplace, Xero Marketplace, QuickBooks Marketplace.

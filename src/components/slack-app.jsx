@@ -54,7 +54,7 @@ function AddToSlack({ large }) {
 const HERO = {
   chip: 'REVLY FOR SLACK', chipClass: 'chip-pink',
   headline: <>See every new review{' '}<br /><span className="pay">in Slack, automatically.</span></>,
-  lead: "Revly watches your listings on G2, Capterra, Trustpilot, the Shopify App Store, WordPress.org, WooCommerce, Xero and QuickBooks. When a review appears, changes or disappears, Revly posts it to the Slack channel you choose, with the rating, the reviewer's words and a one-click path to respond.",
+  lead: "Revly watches your listings on G2, Capterra, Trustpilot, the Shopify App Store, the Apple App Store, WordPress.org, WooCommerce, Xero and QuickBooks. When a review appears, changes or disappears, Revly posts it to the Slack channel you choose, with the rating, the reviewer's words and a one-click path to respond.",
   ctas: <a className="btn btn-yellow btn-lg" href="/pricing/">Get Slack notifications for reviews</a>,
 };
 
