@@ -31,7 +31,7 @@ Last updated: 2026-12-08
 - Collected reviews: 200/month
 - Team members: 3
 - Review monitoring: every 6 hours
-- Included: AI review enhancement, AI response suggestions, Apple App Store replies from Revly, AI sentiment analysis, custom branding, incentives, reports, review widget, notifications
+- Included: AI review enhancement, AI response suggestions, Apple App Store replies and auto-reply from Revly, AI sentiment analysis, custom branding, incentives, reports, review widget, notifications
 
 ## Team
 
@@ -42,7 +42,7 @@ Last updated: 2026-12-08
 - Collected reviews: 1,000/month
 - Team members: unlimited
 - Review monitoring: every 2 hours
-- Included: everything in Core, plus Apple App Store auto-reply, API access, integrations, MCP access for Claude and ChatGPT, automatic incentive fulfillment, custom domain, white-label
+- Included: everything in Core, plus API access, integrations, MCP access for Claude and ChatGPT, automatic incentive fulfillment, custom domain, white-label
 
 ## Agency
 
