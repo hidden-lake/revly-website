@@ -15,6 +15,7 @@ import { meta as badgesMeta, blocks as badgesBlocks, faqs as badgesFaqs } from '
 import { meta as respondToNegativeG2ReviewMeta, blocks as respondToNegativeG2ReviewBlocks, faqs as respondToNegativeG2ReviewFaqs } from '../content/post-respond-to-negative-g2-review.js';
 import { meta as respondingToSoftwareReviewsMeta, blocks as respondingToSoftwareReviewsBlocks, faqs as respondingToSoftwareReviewsFaqs } from '../content/post-responding-to-software-reviews.js';
 import { meta as shopifyAppStoreReviewsMeta, blocks as shopifyAppStoreReviewsBlocks, faqs as shopifyAppStoreReviewsFaqs } from '../content/post-shopify-app-store-reviews.js';
+import { meta as reviewManagementSoftwareForSaasMeta, blocks as reviewManagementSoftwareForSaasBlocks, faqs as reviewManagementSoftwareForSaasFaqs } from '../content/post-review-management-software-for-saas.js';
 
 export const POSTS = [
   { ...g2CapterraMeta, blocks: g2CapterraBlocks, faqs: g2CapterraFaqs },
@@ -25,6 +26,7 @@ export const POSTS = [
   { ...respondToNegativeG2ReviewMeta, blocks: respondToNegativeG2ReviewBlocks, faqs: respondToNegativeG2ReviewFaqs },
   { ...respondingToSoftwareReviewsMeta, blocks: respondingToSoftwareReviewsBlocks, faqs: respondingToSoftwareReviewsFaqs },
   { ...shopifyAppStoreReviewsMeta, blocks: shopifyAppStoreReviewsBlocks, faqs: shopifyAppStoreReviewsFaqs },
+  { ...reviewManagementSoftwareForSaasMeta, blocks: reviewManagementSoftwareForSaasBlocks, faqs: reviewManagementSoftwareForSaasFaqs },
 ];
 
 // Newest first on the index, so the latest post always takes the featured slot next to
