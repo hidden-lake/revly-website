@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Hand-drawn illustration of three review cards joined by one line into a single panel.">
+  <rect width="640" height="360" fill="#f1057a"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Three small review cards, one per review site -->
+    <path d="M92 70 C138 67 186 67 226 70 C229 92 229 112 226 132 C186 135 138 135 92 132 C89 112 89 92 92 70 Z"/>
+    <path d="M112 92 C140 91 170 91 204 92"/>
+    <path d="M112 110 C132 109 152 109 172 110"/>
+
+    <path d="M92 150 C138 147 186 147 226 150 C229 172 229 192 226 212 C186 215 138 215 92 212 C89 192 89 172 92 150 Z"/>
+    <path d="M112 172 C140 171 170 171 204 172"/>
+    <path d="M112 190 C132 189 152 189 172 190"/>
+
+    <path d="M92 230 C138 227 186 227 226 230 C229 252 229 272 226 292 C186 295 138 295 92 292 C89 272 89 252 92 230 Z"/>
+    <path d="M112 252 C140 251 170 251 204 252"/>
+    <path d="M112 270 C132 269 152 269 172 270"/>
+
+    <!-- Lines from each card joining into one -->
+    <path d="M230 101 C276 103 300 140 334 176"/>
+    <path d="M230 181 C268 180 300 180 334 180"/>
+    <path d="M230 261 C276 259 300 222 334 184"/>
+
+    <!-- One panel holding everything -->
+    <path d="M340 92 C410 88 486 88 548 92 C552 150 552 210 548 268 C486 272 410 272 340 268 C336 210 336 150 340 92 Z"/>
+    <path d="M370 122 C420 121 470 121 518 122"/>
+    <path d="M370 158 C420 157 470 157 518 158"/>
+    <path d="M370 194 C420 193 470 193 518 194"/>
+    <path d="M370 230 C404 229 438 229 470 230"/>
+    <path d="M500 222 C506 228 510 234 514 240 C522 226 530 214 540 204" stroke-width="5"/>
+  </g>
+</svg>
